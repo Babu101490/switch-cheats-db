@@ -177,5 +177,15 @@
     },
     "attribution": {
         "Redout 2.txt": "By Hazerou, sds\n\nIncluded in the text file:\n[FPS]\n[VSync]\n[Upscale Quality]\n[Enable / Disable Dynamic Resolution]\n[RRS]\n[Image Sharpening]\n[New Film]\n[Vignette]\n[Grain Quantization]\n[Distortion Effects]\n[Fog]\n[Motion Blur]\n[Film Grain]\n[Chromatic Aberration]\n[Lens Flare]\n[Sky Lighting Quality]\n[Adaptive Exposure]\n[View Distance Scale]\n[DOF]\n[Anisotropic Filtering]\n[AA]\n[MSAA]\n[SSAO]\n[Shadow]\n[Shadow Distance]\n[Bloom]\n[MIN/MAX/Default GFX Quality]\n\nNote:\n[Upscale Quality] Is also known as Graphics Texture Filtering and it's noticeable (more usable) when using lower RRS + AA OFF, AA Very Low or AA Low.\nType-0: Nearest filtering\nType-1: Simple Bilinear\nType-2: Directional blur with unsharp mask upsample. (default)\nType-3: 5-tap Catmull-Rom bicubic, approximating Lanczos 2.\nType-4: 13-tap Lanczos 3.\nType-5: 36-tap Gaussian-filtered unsharp mask (very expensive, but good for extreme upsampling)\n\nThe [GFX Quality] Are For:\n[Adaptive Exposure]\n[View Distance Scale]\n[DOF]\n[Anisotropic Filtering]\n[MSAA]\n[SSAO]\n[Shadow]\n[Shadow Distance]\n[Bloom]\n\nPlease use:\n[RRS] is Render Resolution Scale and it disables Dynamic Resolution Function.\nHandheld RRS for Handheld Mode.\nDocked RRS for Docked Mode.\n\nIssues:\nSome GFX Codes has NO Function/Effect to Game.\nAA not present becouse of crash Game\n|Need OC|"
+    },
+    "054525D566903BDD": {
+        "[Timer reset to 0]": "[Timer reset to 0]\n580F0000 0845F860\n580F1000 00000000\n580F1000 000000B0\n580F1000 00000008\n780F0000 000009C0\n640F0000 00000000 00000000\n\n",
+        "[get ptr & hack power to 208]": "[get ptr & hack power to 208]\n04000000 00F7DC00 14E6F2DC\n08000000 0493A770 B00254BB A93873FB\n08000000 0493A778 910221BC 8B29737B\n08000000 0493A780 F940039C F9055B7C\n08000000 0493A788 A97873FB F9055F7C\n08000000 0493A790 17190D1D 18000053\n04000000 0493A798 000000D0\n\n",
+        "[get ptrs only]": "[get ptrs only]\n04000000 00F7DC00 14E6F2DC\n08000000 0493A770 B00254BB A93873FB\n08000000 0493A778 910221BC 8B29737B\n08000000 0493A780 F940039C F9055B7C\n08000000 0493A788 A97873FB F9055F7C\n08000000 0493A790 17190D1C B94089AD\n\n",
+        "[back to normal]": "[back to normal]\n04000000 00F7DC00 B94089AD\n04000000 00F7DC04 0B1301B3\n\n",
+        "[Upgrade selected craft]": "[Upgrade selected craft]\n580F0000 093CFAC0\n780F0000 00000004\n680F1000 00000050 00000050\n680F1000 00000050 00000050\n680F0000 00000050 00000050\n\n",
+        "[Downgrade selected craft]": "[Downgrade selected craft]\n580F0000 093CFAC0\n780F0000 00000004\n680F1000 00000002 00000002\n680F1000 00000002 00000002\n680F0000 00000002 00000002\n\n",
+        "[Upgrade selected propulsor]": "[Upgrade selected propulsor]\n580F0000 093CFAD0\n780F0000 00000004\n680F1000 00000050 00000050\n680F1000 00000050 00000050\n680F0000 00000050 00000050\n\n",
+        "[Downgrade selected propulsor]": "[Downgrade selected propulsor]\n580F0000 093CFAD0\n780F0000 00000004\n680F1000 00000000 00000000\n680F1000 00000000 00000000\n680F0000 00000000 00000000\n\n"
     }
 }

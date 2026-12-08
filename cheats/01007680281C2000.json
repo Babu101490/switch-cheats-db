@@ -1,0 +1,7 @@
+{
+    "EB689BC8C840245A": {
+        "[Inf lives]": "[Inf lives]\n01000000 003F54D8 00000008\n\n",
+        "[Inf bombs]": "[Inf bombs]\n01000000 003F54D9 00000008\n\n",
+        "[Max power]": "[Max power]\n02000000 003E8270 00000080\n\n"
+    }
+}

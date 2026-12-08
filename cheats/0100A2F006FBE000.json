@@ -3,12 +3,15 @@
         "[99999999 GP]": "[99999999 GP]\n580f0000 02e636c8\n780f0000 00004b14\n640f0000 00000000 05F5E0FF\n\n",
         "[9999999 EXP]": "[9999999 EXP]\n580f0000 02e636c8\n780f0000 00004b54\n640f0000 00000000 0098967F\n\n",
         "[999999 EXP]": "[999999 EXP]\n580f0000 02e636c8\n780f0000 00004b54\n640f0000 00000000 000f423f\n\n",
-        "[99999 EXP]": "[99999 EXP]\n580f0000 02e636c8\n780f0000 00004b54\n640f0000 00000000 0001869f\n\ncredits user optantic Thank You\n\nOnly use one xp modifier at a time.\n\n"
+        "[99999 EXP]": "[99999 EXP]\n580f0000 02e636c8\n780f0000 00004b54\n640f0000 00000000 0001869f\n\ncredits user optantic Thank You\n\nOnly use one xp modifier at a time.\n\n",
+        "[99999 EXP (ibnux)]": "[99999 EXP (ibnux)]\n580F0000 02E636C8\n780F0000 00004B54\n640F0000 00000000 0001869F\n\n"
     },
     "0A4D71A302961148": {
         "[99999999 GP]": "[99999999 GP]\n580f0000 02e636c8\n780f0000 00004b14\n640f0000 00000000  05F5E0FF\n\n",
         "[9999999 EXP for lv up more]": "[9999999 EXP for lv up more]\n580f0000 02e636c8\n780f0000 00004b54\n640f0000 00000000  0098967F\n\n",
-        "[99999 EXP for lv up less]": "[99999 EXP for lv up less]\n580f0000 02e636c8\n780f0000 00004b54\n640f0000 00000000  0001869f\n\n"
+        "[99999 EXP for lv up less]": "[99999 EXP for lv up less]\n580f0000 02e636c8\n780f0000 00004b54\n640f0000 00000000  0001869f\n\n",
+        "[9999999 EXP]": "[9999999 EXP]\n04100000 98FD2554 0098967F\n\n",
+        "[99999999 GP (SXOS-DB)]": "[99999999 GP (SXOS-DB)]\n04100000 98FD2514 05F5E0FF\n\n"
     },
     "attribution": {
         "Cat Quest 1.0.1.txt": ""

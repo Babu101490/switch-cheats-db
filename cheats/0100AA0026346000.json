@@ -1,0 +1,10 @@
+{
+    "C27DD7AACDCA97C3": {
+        "[CharacterController _strengthMultiplier 10]": "[CharacterController _strengthMultiplier 10]\n580F0000 074F6720\n580F1000 000000B8\n580F1000 00000000\n580F1000 00000038\n580F1000 00000090\n780F0000 000000E4\n640F0000 00000000 41200000\n\n",
+        "[CharacterController _stamina 10]": "[CharacterController _stamina 10]\n580F0000 074F6720\n580F1000 000000B8\n580F1000 00000000\n580F1000 00000038\n580F1000 00000090\n780F0000 000000E0\n640F0000 00000000 41200000\n\n",
+        "[CharacterController _reachMultiplier 2]": "[CharacterController _reachMultiplier 2]\n580F0000 074F6720\n580F1000 000000B8\n580F1000 00000000\n580F1000 00000038\n580F1000 00000090\n780F0000 000000E8\n640F0000 00000000 40000000\n\n",
+        "[For info]": "[For info]\n20000000\n\n",
+        "[score]": "[score]\n04000000 034E33F4 B9403100\n\n",
+        "[ end]": "[ end]\n20000001\n\n"
+    }
+}

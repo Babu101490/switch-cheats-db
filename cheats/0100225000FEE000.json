@@ -21,7 +21,9 @@
         "[Human Have All Weapons]": "[Human Have All Weapons]\n01000000 003dfc3a 0000003f\n01000000 0050e3ec 00000008\n\n",
         "[Have All Keys]": "[Have All Keys]\n01000000 003dfc40 0000001f\n\n",
         "[Have All Maps]": "[Have All Maps]\n02000000 003dfc41 000001ff\n\n",
-        "[Unlock EXTRA]": "[Unlock EXTRA]\n01000000 003dfc11 00000001\n\n"
+        "[Unlock EXTRA]": "[Unlock EXTRA]\n01000000 003dfc11 00000001\n\n",
+        "[Inf Energy]": "[Inf Energy]\n04000000 001672A8\nE1A00000 04000000\n001672D0 E3A06008\n04000000 00167284\nE3B04000 04000000\n001678D0 E3A05064\n04000000 00167C10\nE3A06064 04000000\n00167CD4 E3A05064\n04000000 00168E8C\nE3A04064 04000000\n00169730 E3A04064\n04000000 00169974\nE3A04064 04000000\n00169974 E3A04064\n\n",
+        "[Inf Tank Sub Weapon]": "[Inf Tank Sub Weapon]\n04000000 00131838\nE1A00000 04000000\n00131844 E3A05008\n\n"
     },
     "CB248EFC0E80B579": {
         "[Ship Energy unlimited]": "[Ship Energy unlimited]\n01100000 20049014 00000008\n\n",

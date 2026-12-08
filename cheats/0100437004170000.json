@@ -14,7 +14,12 @@
     "D59D81C06F923846": {
         "[Hearts MAX with minus]": "[Hearts MAX with minus]\n80000800\n580F0000 01772AA0\n580F1000 00000050\n580F1000 00000018\n580F1000 00000000\n580F1000 00000010\n780F0000 00000088\n640F0000 00000000 4B189680\n\n",
         "[60 FPS]": "[60 FPS]\n580F0000 00F68CC0\n580F1000 000001D0\n580F1000 000000E8\n780F0000 00000F14\n640F0000 00000000 00000001\n\n",
-        "[Default 30 FPS]": "[Default 30 FPS]\n580F0000 00F68CC0\n580F1000 000001D0\n580F1000 000000E8\n780F0000 00000F14\n640F0000 00000000 00000002\n\n"
+        "[Default 30 FPS]": "[Default 30 FPS]\n580F0000 00F68CC0\n580F1000 000001D0\n580F1000 000000E8\n780F0000 00000F14\n640F0000 00000000 00000002\n\n",
+        "[add on use]": "[add on use]\n04000000 00494758 4B16014A\n04000000 00494758 0B16014A\n\n",
+        "[add x4]": "[add x4]\n04000000 004944C4 0B0C01AD\n04000000 004944C4 0B0C09AD\n\n",
+        "[exp read]": "[exp read]\n04000000 0054E650 BD400900\n\n",
+        "[bar full]": "[bar full]\n04000000 00549424 BD400A62\n04000000 00549424 1475CD67\n04000000 022BC9C0 1C000062\n04000000 022BC9C4 BD000A62\n04000000 022BC9C8 178A3298\n04000000 022BC9CC 461C4000\n\n",
+        "[Off enable]": "[Off enable]\n04000000 00494758 4B16014A\n04000000 004944C4 0B0C01AD\n04000000 00549424 BD400A62\n\n"
     },
     "attribution": {
         "Portal Knights 1.5.3 and 1.7.2 by merlin555.txt": "Hearts MAX are not infinite.\nWorks only with a new charackter !!\nPress the Minus button several times until the maximum heart is reached.\nEach character and weapon has a different number of MAX hearts.\n7 to 20 hearts are possible from beginning.\nThen press \"X\" and forgive the points in Endurance until you have 20 hearts.",

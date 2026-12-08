@@ -83,5 +83,25 @@
     "attribution": {
         "Atelier Ryza Ever Darkness and the secret Hideout ver 1.0 and 1.0.1 and 1.0.7 by matias3ds gbatemp 91wii Tamtam ver 1.0.6 by bScrew.txt": "",
         "Atelier Ryza Ever Darkness & the Secret Hideout.txt": "By retole\n\nNeeds MAX OC"
+    },
+    "C903ABD00F428B59": {
+        "[Gold 9999999]": "[Gold 9999999]\n040F0000 018B1D10 0098967F\n\n",
+        "[Item x 999]": "[Item x 999]\n300E0000 00001388\n020E0000 0185914E 000003E7\n780E0000 00000042\n310E0000\n20000000\n\n",
+        "[Lent All Status 1000]": "[Lent All Status 1000]\n020F0000 018B24DC 000003E7\n020F0000 018B24E0 000003E7\n020F0000 018B24E4 000003E7\n020F0000 018B24E8 000003E7\n\n",
+        "[Lent AP 999]": "[Lent AP 999]\n020F0000 018B24D0 000003E7\n020F0000 018B24D8 000003E7\n\n",
+        "[Lent HP 9999]": "[Lent HP 9999]\n020F0000 018B24CC 0000270F\n020F0000 018B24D4 0000270F\n\n",
+        "[Lent Max Exp]": "[Lent Max Exp]\n040F0000 018B24C8 000F423F\n\n",
+        "[Lent Max Lv]": "[Lent Max Lv]\n010F0000 018B24C4 00000063\n\n",
+        "[Max Alchemy LV]": "[Max Alchemy LV]\n010F0000 018B15D8 00000063\n\n",
+        "[Ryza AP 999]": "[Ryza AP 999]\n020F0000 018B1D30 000003E7\n020F0000 018B1D38 000003E7\n\n",
+        "[Ryza HP 9999]": "[Ryza HP 9999]\n020F0000 018B1D2C 0000270F\n020F0000 018B1D34 0000270F\n\n",
+        "[Ryza Max Exp]": "[Ryza Max Exp]\n040F0000 018B1D28 000F423F\n\n",
+        "[Ryza Max Lv]": "[Ryza Max Lv]\n010F0000 018B1D24 00000063\n\n",
+        "[Ryza Status 1000]": "[Ryza Status 1000]\n020F0000 018B1D3C 000003E7\n020F0000 018B1D40 000003E7\n020F0000 018B1D44 000003E7\n020F0000 018B1D48 000003E7\n\n",
+        "[Tao All Status 1000]": "[Tao All Status 1000]\n020F0000 018B28AC 000003E7\n020F0000 018B28B0 000003E7\n020F0000 018B28B4 000003E7\n020F0000 018B28B8 000003E7\n\n",
+        "[Tao AP 999]": "[Tao AP 999]\n020F0000 018B28A0 000003E7\n020F0000 018B28A8 000003E7\n\n",
+        "[Tao HP 9999]": "[Tao HP 9999]\n020F0000 018B289C 0000270F\n020F0000 018B28A4 0000270F\n\n",
+        "[Tao Max Exp]": "[Tao Max Exp]\n040F0000 018B2898 000F423F\n\n",
+        "[Tao Max Lv]": "[Tao Max Lv]\n010F0000 018B2894 00000063\n\n"
     }
 }

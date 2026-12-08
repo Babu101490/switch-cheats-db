@@ -5,7 +5,9 @@
     },
     "8D2316A709875547": {
         "[Lives unlimited]": "[Lives unlimited]\n580F0000 035BF6B0\n780F1000 0000B97C\n620F0000 00000000 000003E7\n\n",
-        "[Hearts unlimited]": "[Hearts unlimited]\n580F0000 035BF6C8\n780F1000 0000B984\n610F0000 00000000 00000003\n\n"
+        "[Hearts unlimited]": "[Hearts unlimited]\n580F0000 035BF6C8\n780F1000 0000B984\n610F0000 00000000 00000003\n\n",
+        "[Infinite Lives Off]": "[Infinite Lives Off]\n04000000 003D7464 51000515\n\n",
+        "[Infinite Lives On]": "[Infinite Lives On]\n04000000 003D7464 51000115\n\n"
     },
     "attribution": {
         "Sigi -A Fart for Melusina by Zit866 and ver 1.0.3 by merlin555.txt": "Before going to a Mach disable codes. And you must be first at the beginning. "

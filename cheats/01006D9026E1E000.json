@@ -1,0 +1,19 @@
+{
+    "B5201EB3D57D5931": {
+        "[  Moon jump (hold ZL+B)]": "[  Moon jump (hold ZL+B)]\n80000102\n580F0000 006A5DF8\n780F0000 00000150\n640F0000 00000000 00000100\n20000000\n\n",
+        "[Move speed x2 (player)]": "[Move speed x2 (player)]\n14050000 00440A50 B0001328\n04000000 00048FD0 140FDEA0\n20000000\n\n",
+        "[Infinite hearts]": "[Infinite hearts]\n01000000 00673F00 00000004\n\n",
+        "[Infinite hearts OFF (turn on once then off)]": "[Infinite hearts OFF (turn on once then off)]\n01000000 00673F00 00000000\n\n",
+        "[Hearts 9 of 9]": "[Hearts 9 of 9]\n08000000 0068CB2C 00000009 00000009\n\n",
+        "[Total crystals 9999]": "[Total crystals 9999]\n04000000 0068CB40 0000270F\n\n",
+        "[Crystals in level 100]": "[Crystals in level 100]\n04000000 0068CBE0 00000064\n\n",
+        "[Keys 9]": "[Keys 9]\n04000000 0068CBE8 00000009\n\n",
+        "[Jellies 9 (red blue green)]": "[Jellies 9 (red blue green)]\n08000000 0068CBEC 00000009 00000009\n04000000 0068CBF4 00000009\n\n",
+        "[Clockwork gobbos 9]": "[Clockwork gobbos 9]\n04000000 0068CBFC 00000009\n\n",
+        "[Binoculars]": "[Binoculars]\n04000000 0068CBE4 00000001\n\n",
+        "[code cave]": "[code cave]\n20000000\n\n",
+        "[Move speed x2 (player) (tomvita)]": "[Move speed x2 (player) (tomvita)]\n04000000 00440A50 B0001328\n04000000 00440A54 F946FD08\n04000000 00440A58 CB080009\n04000000 00440A5C F101313F\n04000000 00440A60 54000060\n04000000 00440A64 F101513F\n04000000 00440A68 540000E1\n04000000 00440A6C B9400009\n04000000 00440A70 4B09028A\n04000000 00440A74 1110014B\n04000000 00440A78 7120017F\n04000000 00440A7C 54000042\n04000000 00440A80 0B0A0294\n04000000 00440A84 B9000014\n04000000 00440A88 17F02153\n\n",
+        "[Move speed x2 (player) (off)]": "[Move speed x2 (player) (off)]\n04000000 00048FD0 B9000014\n\n",
+        "[code cave end]": "[code cave end]\n20000001\n\n"
+    }
+}

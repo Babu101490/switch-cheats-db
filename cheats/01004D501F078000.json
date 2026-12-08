@@ -1,0 +1,13 @@
+{
+    "B18F4EAC4D5148A1": {
+        "[Cheats by TomSwitch(enable to restore ASM)]": "[Cheats by TomSwitch(enable to restore ASM)]\n04000000 006F5F74 1E212800\n04000000 0090489C B9401008\n04000000 00793B98 51000508\n\n",
+        "[exp x4]": "[exp x4]\n04000000 006F5F74 1E212800\n04000000 006F5F74 140F6BDF\n04000000 00AD0EF0 1E202800\n04000000 00AD0EF4 1E202800\n04000000 00AD0EF8 1E212800\n04000000 00AD0EFC 17F0941F\n\n",
+        "[inventory qty 100]": "[inventory qty 100]\n04000000 0090489C B9401008\n04000000 0090489C 14073199\n04000000 00AD0F00 18000068\n04000000 00AD0F04 B9001008\n04000000 00AD0F08 17F8CE66\n04000000 00AD0F0C 00000064\n\n",
+        "[skill point no dec]": "[skill point no dec]\n04000000 00793B98 51000508\n04000000 00793B98 D503201F\n\n",
+        "[For info]": "[For info]\n20000000\n\n",
+        "[read values]": "[read values]\n04000000 006FD104 BD401900\n\n",
+        "[read coins]": "[read coins]\n04000000 0080B768 BD455C00\n\n",
+        "[read skill points]": "[read skill points]\n04000000 007950D8 B940EA88\n\n",
+        "[ end]": "[ end]\n20000001\n\n"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "D7A845A9230AC97E": {
+        "[value read]": "[value read]\n04000000 01A60060 B9401800\n\n",
+        "[item x16]": "[item x16]\n04000000 01D00C38 0B140108\n04000000 01D00C38 0B141108\n\n",
+        "[item no dec]": "[item no dec]\n04000000 01D00F14 4B130129\n04000000 01D00F14 D503201F\n\n",
+        "[instant salvage]": "[instant salvage]\n04000000 01914C40 BD402C01\n04000000 01914C40 1E2E1001\n\n",
+        "[Off enable]": "[Off enable]\n04000000 01D00C38 0B140108\n04000000 01D00F14 4B130129\n04000000 01914C40 BD402C01\n\n"
+    }
+}

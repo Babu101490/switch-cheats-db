@@ -1,0 +1,8 @@
+{
+    "4281149AA999B7B8": {
+        "[Cheats by TomSwitch(enable to restore ASM)]": "[Cheats by TomSwitch(enable to restore ASM)]\n04000000 031059D0 3940E668\n\n",
+        "[unlimited time]": "[unlimited time]\n04000000 031059D0 3940E668\n04000000 031059D0 52800028\n\n",
+        "[ stop time]": "[ stop time]\n04000000 03105930 3940E268\n80000100\n04000000 03105930 3940E268\n04000000 03105930 52800028\n20000000\n\n",
+        "[ time's up]": "[ time's up]\n04000000 0310594C BD403260\n80000200\n04000000 0310594C BD403260\n04000000 0310594C 1E2703E0\n20000000\n\n"
+    }
+}

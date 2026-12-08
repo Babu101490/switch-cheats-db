@@ -1,0 +1,14 @@
+{
+    "19B3877DD7FF4AD4": {
+        "[Cheats by TomSwitch]": "[Cheats by TomSwitch]\n04000000 023A7EDC BD406000\n\n",
+        "[hp=hp max]": "[hp=hp max]\n580F0000 079C3870\n580F1000 000000B8\n580F1000 00000018\n580F1000 00000090\n584E2F00 00000010\nA8EF0200 00000020\n\n",
+        "[PlayerBehaviour collectRange 100]": "[PlayerBehaviour collectRange 100]\n580F0000 079C3870\n580F1000 000000B8\n580F1000 00000018\n780F0000 000000D0\n640F0000 00000000 42C80000\n\n",
+        "[PlayerBehaviour _isImperviousCounter 1000]": "[PlayerBehaviour _isImperviousCounter 1000]\n580F0000 079C3870\n580F1000 000000B8\n580F1000 00000018\n780F0000 000001A0\n640F0000 00000000 000003E8\n\n",
+        "[PlayerBehaviour xpBoost 5]": "[PlayerBehaviour xpBoost 5]\n580F0000 079C3870\n580F1000 000000B8\n580F1000 00000018\n780F0000 000001DC\n640F0000 00000000 40A00000\n\n",
+        "[currency multiplier 32]": "[currency multiplier 32]\n04000000 023A7EDC BD406000\n04000000 023A7EDC 1E27F000\n\n",
+        "[For info]": "[For info]\n20000000\n\n",
+        "[Hp _currentHp]": "[Hp _currentHp]\n580F0000 079C3870\n580F1000 000000B8\n580F1000 00000018\n580F1000 00000090\n780F0000 00000020\n640F0000 00000000 42C80000\n\n",
+        "[PlayerBehaviour experience]": "[PlayerBehaviour experience]\n580F0000 079C3870\n580F1000 000000B8\n580F1000 00000018\n780F0000 00000020\n640F0000 00000000 42BA0000\n\n",
+        "[ end]": "[ end]\n20000001\n\n"
+    }
+}

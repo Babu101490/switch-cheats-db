@@ -139,7 +139,10 @@
         "[Default Max Quality Override To Highest OFF]": "[Default Max Quality Override To Highest OFF]\n580F0000 069D9ED8\n680F0000 00000000 00000000\n\n",
         "[Max Quality Override To Highest ON]": "[Max Quality Override To Highest ON]\n580F0000 069D9ED8\n680F0000 00000001 00000001\n\n",
         "[Distortion Effects OFF]": "[Distortion Effects OFF]\n580F0000 06918F30\n680F0000 00000001 00000001\n\n",
-        "[Default Distortion Effects ON]": "[Default Distortion Effects ON]\n580F0000 06918F30\n680F0000 00000000 00000000\n\n"
+        "[Default Distortion Effects ON]": "[Default Distortion Effects ON]\n580F0000 06918F30\n680F0000 00000000 00000000\n\n",
+        "[Enemy does not attack]": "[Enemy does not attack]\n04000000 0033EF80 D65F03C0\n\n",
+        "[Enemy does not attack (off)]": "[Enemy does not attack (off)]\n04000000 0033EF80 D100C3FF\n\n",
+        "[Updated 99999 Gems]": "[Updated 99999 Gems]\n580F0000 0616E400\n780F0000 000002CC\n640F0000 00000000 0001869F\n\n"
     },
     "attribution": {
         "Spyro Reignited v1.0.1 by Smoker1 wiitendo84 and patjenova.txt": "",

@@ -9,7 +9,19 @@
         "[mm7 inf hp]": "[mm7 inf hp]\n01000000 052D3468 00000023\n\n",
         "[mm8 inf hp]": "[mm8 inf hp]\n01000000 0531F92F 00000040\n\n",
         "[mm9 inf hp]": "[mm9 inf hp]\n01000000 0542EB52 0000001E\n\n",
-        "[mm10 inf hp]": "[mm10 inf hp]\n01000000 0567E358 0000001c\n\n"
+        "[mm10 inf hp]": "[mm10 inf hp]\n01000000 0567E358 0000001c\n\n",
+        "[Master Code]": "[Master Code]\n580F0000 00D3A2A0\n580F1000 038CB840\n580F1000 00000008\n780F0000 0000000F\n\n",
+        "[MM1 Infinite Bombman Power]": "[MM1 Infinite Bombman Power]\n400E0000 00000000 0000006D\n610F01E0 00000000 0000001C\n\n",
+        "[MM1 Infinite Cutman Power]": "[MM1 Infinite Cutman Power]\n400E0000 00000000 0000006B\n610F01E0 00000000 0000001C\n\n",
+        "[MM1 Infinite Elecman Power]": "[MM1 Infinite Elecman Power]\n400E0000 00000000 0000006F\n610F01E0 00000000 0000001C\n\n",
+        "[MM1 Infinite Fireman Power]": "[MM1 Infinite Fireman Power]\n400E0000 00000000 0000006E\n610F01E0 00000000 0000001C\n\n",
+        "[MM1 Infinite Gutsman Power]": "[MM1 Infinite Gutsman Power]\n400E0000 00000000 00000070\n610F01E0 00000000 0000001C\n\n",
+        "[MM1 Infinite Health]": "[MM1 Infinite Health]\n400E0000 00000000 0000006A\n610F01E0 00000000 0000001C\n\n",
+        "[MM1 Infinite Iceman Power]": "[MM1 Infinite Iceman Power]\n400E0000 00000000 0000006C\n610F01E0 00000000 0000001C\n\n",
+        "[MM1 Infinite Lifes]": "[MM1 Infinite Lifes]\n400E0000 00000000 000000A6\n610F01E0 00000000 0000001C\n\n",
+        "[MM1 Infinite Magnet Beam]": "[MM1 Infinite Magnet Beam]\n400E0000 00000000 00000071\n610F01E0 00000000 0000001C\n\n",
+        "[MM1 Invurnerable]": "[MM1 Invurnerable]\n400E0000 00000000 00000055\n610F01E0 00000000 00000001\n\n",
+        "[MM1 Unlock All Weapons]": "[MM1 Unlock All Weapons]\n400E0000 00000000 0000005D\n610F01E0 00000000 000000FF\n\n"
     },
     "attribution": {
         "Mega Man Legacy Collection by arismendy64.txt": "Controls:\nZL + Left = Fireflower\nZL + Right = Style Specific Power-Up #1\nZL + Up = Style Specific Power-Up #2\nZL + Down = Mushroom (Hammer Suit for 3D World)"

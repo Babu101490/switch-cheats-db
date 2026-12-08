@@ -3,7 +3,9 @@
         "[Begin With Invincibility]": "[Begin With Invincibility]\n01000000 00847538 00000029\n\n",
         "[Max Missiles on Pick Up]": "[Max Missiles on Pick Up]\n01000000 008483a5 0000000d\n\n",
         "[Max Pod Power on Pick Up]": "[Max Pod Power on Pick Up]\n01000000 008483d5 0000000d\n\n",
-        "[Max Bits on Pick Up]": "[Max Bits on Pick Up]\n01000000 008483c5 00000009\n\n"
+        "[Max Bits on Pick Up]": "[Max Bits on Pick Up]\n01000000 008483c5 00000009\n\n",
+        "[Begin With Invincibility (ibnux)]": "[Begin With Invincibility (ibnux)]\n01000000 001A3BF8 00000029\n\n",
+        "[Max Missiles on Pick Up (ibnux)]": "[Max Missiles on Pick Up (ibnux)]\n01000000 001A4A65 0000000D\n\n"
     },
     "A9BAB930855CED47": {
         "[Begin With Invincibility]": "[Begin With Invincibility]\n01000000 001a3ba8 00000029\n\n",

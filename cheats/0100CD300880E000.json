@@ -18,7 +18,8 @@
         "[Ball 1 FunHouse WILLIAMS]": "[Ball 1 FunHouse WILLIAMS]\n01000000 1557D667 00000001\n\n",
         "[Ball 1 LAHero Shown as 2 DATA EAST]": "[Ball 1 LAHero Shown as 2 DATA EAST]\n01000000 1562D6FD 00000001\n\n",
         "[Ball 1 Diner WILLIAMS]": "[Ball 1 Diner WILLIAMS]\n01000000 1558D2D8 00000000\n\n",
-        "[Ball 1 8BallDel BALLY]": "[Ball 1 8BallDel BALLY]\n01000000 155CD3DB 00000000\n\n"
+        "[Ball 1 8BallDel BALLY]": "[Ball 1 8BallDel BALLY]\n01000000 155CD3DB 00000000\n\n",
+        "[Ball1 ElviraPartyMon BALLY]": "[Ball1 ElviraPartyMon BALLY]\n01000000 1558D2D8 000000F1\n\n"
     },
     "attribution": {
         "The Pinball Arcade ver 1.0.3 by Smoker1.txt": "Simple codes. Most of the time Unlimited Health does not work! I do not know how to make pointers, sorry!\n"

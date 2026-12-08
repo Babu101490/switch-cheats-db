@@ -14,7 +14,7 @@
         "[Pocket Bank Money Max]": "[Pocket Bank Money Max]\n04000000 0281D3BC 1A88B108\n\n",
         "[2x HP growth rate (when upgrading)]": "[2x HP growth rate (when upgrading)]\n04000000 026CC568 0B1406A8\n\n",
         "[4x HP growth rate (when upgrading)]": "[4x HP growth rate (when upgrading)]\n04000000 026CC568 0B140AA8\n\n",
-        "[HP growth rate 8 times (when upgrading)\uff09]": "[HP growth rate 8 times (when upgrading)\uff09]\n04000000 026CC568 0B140EA8\n\n"
+        "[HP growth rate 8 times (when upgrading)）]": "[HP growth rate 8 times (when upgrading)）]\n04000000 026CC568 0B140EA8\n\n"
     },
     "9DDA1EFEEF70DE46": {
         "[01# Max health Player]": "[01# Max health Player]\n08000000 05562290 000001F4 000001F4\n\n",
@@ -65,7 +65,14 @@
         "[08# Deposit/Withdraw in Bank to get max Money]": "[08# Deposit/Withdraw in Bank to get max Money]\n04000000 0261A604 0098967F\n04000000 0261A5EC 180000C1\n\n",
         "[09# Inf Warehouse items]": "[09# Inf Warehouse items]\n04000000 0281D0AC 6B1F02E1\n\n",
         "[10# Inf Money]": "[10# Inf Money]\n04000000 02949930 7100027F\n04000000 02949934 5400004A\n04000000 02949938 52800013\n04000000 0294993C 0B130001\n04000000 02949940 D65F03C0\n04000000 0261ACFC 940CBB0D\n\n",
-        "[Rescue team experience 2 times]": "[Rescue team experience 2 times]\n04000000 02949900 52800051\n04000000 02949904 1B117C21\n04000000 02949908 2A0103F4\n04000000 0294990C D65F03C0\n04000000 0281A254 9404BDAB\n\n"
+        "[Rescue team experience 2 times]": "[Rescue team experience 2 times]\n04000000 02949900 52800051\n04000000 02949904 1B117C21\n04000000 02949908 2A0103F4\n04000000 0294990C D65F03C0\n04000000 0281A254 9404BDAB\n\n",
+        "[01# Max health Player (ibnux)]": "[01# Max health Player (ibnux)]\n04000000 05562290 000001F4\n04000000 05562294 000001F4\n\n",
+        "[02# Max health Partner (ibnux)]": "[02# Max health Partner (ibnux)]\n04000000 055623E0 000001F4\n04000000 055623E4 000001F4\n\n",
+        "[9.999.999 PD in Bank]": "[9.999.999 PD in Bank]\n040F0000 05566B38 0098967F\n\n",
+        "[999 Xp 2nd Partner]": "[999 Xp 2nd Partner]\n04000000 05562544 000003E7\n\n",
+        "[999 Xp 3rd Partner]": "[999 Xp 3rd Partner]\n04000000 05562694 000003E7\n\n",
+        "[999 Xp 4th Partner]": "[999 Xp 4th Partner]\n04000000 055627E4 000003E7\n\n",
+        "[999 Xp 5th Partner]": "[999 Xp 5th Partner]\n04000000 05562934 000003E7\n\n"
     },
     "attribution": {
         "Pokemon Mystery Dungeon Rescue Team DX v1.0.1 by patjenova dablackdeath ver 1.0.2 shared by tarophus.txt": "Before going to a Mach disable codes. And you must be first at the beginning. "

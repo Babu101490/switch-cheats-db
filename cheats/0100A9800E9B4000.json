@@ -22,7 +22,24 @@
         "[Inf SP Off]": "[Inf SP Off]\n04000000 002EB498 CB080148\n\n",
         "[1st Item 8 Innocents]": "[1st Item 8 Innocents]\n04000000 0016F764 52800108\n04000000 00171ED4 52800108\n\n",
         "[Move + 5 when equipped]": "[Move + 5 when equipped]\n04000000 0016F560 528000A9\n04000000 00171D04 528000A9\n\n",
-        "[Jump + 20 when equipped]": "[Jump + 20 when equipped]\n04000000 0016F568 52800289\n04000000 00171D0C 52800289\n\n"
+        "[Jump + 20 when equipped]": "[Jump + 20 when equipped]\n04000000 0016F568 52800289\n04000000 00171D0C 52800289\n\n",
+        "[Char 1-8 Max ATK]": "[Char 1-8 Max ATK]\n30050000 00000008\n04050000 0116A850 000F423F\n78050000 00002800\n31050000\n20000000\n\n",
+        "[Char 1-8 Max Counter]": "[Char 1-8 Max Counter]\n300F0000 00000008\n010F0000 0116AC6D 00000063\n780F0000 00002800\n310F0000\n20000000\n\n",
+        "[Char 1-8 Max DEF]": "[Char 1-8 Max DEF]\n30060000 00000008\n04060000 0116A858 000F423F\n78060000 00002800\n31060000\n20000000\n\n",
+        "[Char 1-8 Max EXP]": "[Char 1-8 Max EXP]\n30020000 00000008\n04020000 01169B28 4876E7FF\n04020000 01169B2C 00000017\n78020000 00002800\n31020000\n20000000\n\n",
+        "[Char 1-8 Max HIT]": "[Char 1-8 Max HIT]\n30080000 00000008\n04080000 0116A870 000F423F\n78080000 00002800\n31080000\n20000000\n\n",
+        "[Char 1-8 Max HP]": "[Char 1-8 Max HP]\n30030000 00000008\n04030000 0116A830 0098967F\n04030000 0116A840 0098967F\n78030000 00002800\n31030000\n20000000\n\n",
+        "[Char 1-8 Max INT]": "[Char 1-8 Max INT]\n30070000 00000008\n04070000 0116A860 000F423F\n78070000 00002800\n31070000\n20000000\n\n",
+        "[Char 1-8 Max JM]": "[Char 1-8 Max JM]\n300C0000 00000008\n010C0000 0116FC69 00000063\n780C0000 00002800\n310C0000\n20000000\n\n",
+        "[Char 1-8 Max Mana]": "[Char 1-8 Max Mana]\n30010000 00000008\n04010000 0116A8C0 0098967F\n78010000 00002800\n31010000\n20000000\n\n",
+        "[Char 1-8 Max Move]": "[Char 1-8 Max Move]\n300B0000 00000008\n010B0000 0116AC6B 0000001F\n780B0000 00002800\n310B0000\n20000000\n\n",
+        "[Char 1-8 Max Range]": "[Char 1-8 Max Range]\n300D0000 00000008\n010D0000 0116AC7A 00000063\n780D0000 00002800\n310D0000\n20000000\n\n",
+        "[Char 1-8 Max RES]": "[Char 1-8 Max RES]\n30090000 00000008\n04090000 0116A878 000F423F\n78090000 00002800\n31090000\n20000000\n\n",
+        "[Char 1-8 Max SP]": "[Char 1-8 Max SP]\n30040000 00000008\n04040000 0116A838 0098967F\n04040000 0116A848 0098967F\n78040000 00002800\n31040000\n20000000\n\n",
+        "[Char 1-8 Max SPD]": "[Char 1-8 Max SPD]\n300A0000 00000008\n040A0000 0116A868 000F423F\n780A0000 00002800\n310A0000\n20000000\n\n",
+        "[Char 1-8 Max Throw]": "[Char 1-8 Max Throw]\n300E0000 00000008\n010E0000 0116AC6E 00000063\n780E0000 00002800\n310E0000\n20000000\n\n",
+        "[Max Customer Rank]": "[Max Customer Rank]\n04000000 01169A74 00000000\n04000000 01169A78 02FAF080\n\n",
+        "[Max HL]": "[Max HL]\n04000000 01169A70 4E729FFF\n04000000 01169A74 00000918\n\n"
     },
     "767DC7B2885026A8": {
         "[max HL v 1.0.1]": "[max HL v 1.0.1]\n04000000 010EEA88 05F5E0FF\n\n",
@@ -41,7 +58,8 @@
         "[Hermonie EXP]": "[Hermonie EXP]\n04000000 010F8B40 3B9AC9FF\n\n",
         "[1 char slot mana tides]": "[1 char slot mana tides]\n40000000 00000000 00000000\n04000000 010EF8D8 3B9AC9FF\n\n",
         "[max bonus guage]": "[max bonus guage]\n40000000 00000000 00000000\n01000000 0125D36E 00000009\n\n",
-        "[1 char slot exp]": "[1 char slot exp]\n40000000 00000000 00000000\n04000000 010EEB40 FFFFFFFF\n\n"
+        "[1 char slot exp]": "[1 char slot exp]\n40000000 00000000 00000000\n04000000 010EEB40 FFFFFFFF\n\n",
+        "[max HL]": "[max HL]\n40000000 00000000 00000000\n04000000 010EEA88 3B9AC9FF\n\n"
     },
     "attribution": {
         "Disgaea 4 complete ver 1.0.1 by jericos and 1.1.0 by uzimakiuchiha.txt": "CC buttle and AP buttle codes will only apply during battle\nthese code are only work with atmosphere,because code include address and value check to avoid crash\nI'm not sure that the check is enough to avoid crash,so it's better to use only field cheat code."

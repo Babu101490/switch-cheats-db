@@ -5,9 +5,20 @@
     },
     "7FF1CE75DE313BBA": {
         "[60FPS]": "[60FPS]\n580F0000 038D5C70 \n780F0000 00000F14 \n640F0000 00000000 00000001\n\n",
-        "[30FPS (Default)]": "[30FPS (Default)]\n580F0000 038D5C70 \n780F0000 00000F14 \n640F0000 00000000 00000002\n\n"
+        "[30FPS (Default)]": "[30FPS (Default)]\n580F0000 038D5C70 \n780F0000 00000F14 \n640F0000 00000000 00000002\n\n",
+        "[off One hit kill enemy and player won't die]": "[off One hit kill enemy and player won't die]\n04000000 01BFB234 4B000261\n04000000 018C7174 4B150001\n\n",
+        "[One hit kill enemy and player won't die]": "[One hit kill enemy and player won't die]\n040E0000 01BFB234 2A1303E1\n04000000 018C7174 510FA001\n\n",
+        "[ZL HP=1000 for all who got hit]": "[ZL HP=1000 for all who got hit]\n04000000 018C7174 4B150001\n80000100\n04000000 018C7174 52807D01\n20000000\n\n"
     },
     "attribution": {
         "Tunic.txt": "by ChanseyIsTheBest, sds"
+    },
+    "EFE9C44348FFAA09": {
+        "[off]": "[off]\n04000000 01768C24 4B000261\n04000000 01C77774 2A0103F5\n04000000 0172D678 51000401\n04000000 0172D64C 4B150001\n04000000 0190E8E0 51000401\n04000000 01C77944 4B150001\n\n",
+        "[Player won't die from abadidea, this code is used in One hit kill]": "[Player won't die from abadidea, this code is used in One hit kill]\n040E0000 01768C24 2A1303E1\n\n",
+        "[One hit kill]": "[One hit kill]\n040E0000 01768C24 2A1303E1\n04000000 01C77774 52807D15\n\n",
+        "[Upgrade HP don't consume resource]": "[Upgrade HP don't consume resource]\n04000000 0172D678 51000001\n04000000 0172D64C 51000001\n\n",
+        "[Throwable don't decrease]": "[Throwable don't decrease]\n04000000 0190E8E0 51000001\n\n",
+        "[ZL HP=1000 for all who got hit]": "[ZL HP=1000 for all who got hit]\n80000100\n04000000 01C77944 52807D01\n20000000\n\n"
     }
 }

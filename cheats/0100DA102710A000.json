@@ -1,0 +1,15 @@
+{
+    "31999B98884A9FA6": {
+        "[Infinite health (dev flag)]": "[Infinite health (dev flag)]\n08000000 01B55F40 D65F03C0 52800020\n\n",
+        "[Infinite health off]": "[Infinite health off]\n08000000 01B55F40 340000A8 39420008\n\n",
+        "[Infinite ammo (dev flag)]": "[Infinite ammo (dev flag)]\n08000000 01B55F80 D65F03C0 52800020\n\n",
+        "[Infinite ammo off]": "[Infinite ammo off]\n08000000 01B55F80 340000A8 39428008\n\n",
+        "[Enemies cannot see you (dev flag)]": "[Enemies cannot see you (dev flag)]\n08000000 01B55F60 D65F03C0 52800020\n\n",
+        "[Enemies cannot see you off]": "[Enemies cannot see you off]\n08000000 01B55F60 340000A8 39424008\n\n",
+        "[Mission timer stopped]": "[Mission timer stopped]\n04000000 01B4E344 D503201F\n\n",
+        "[Mission timer stopped off]": "[Mission timer stopped off]\n04000000 01B4E344 BD009660\n\n",
+        "[Mission timer to 0]": "[Mission timer to 0]\n580F0000 06196980\n580F1000 000000B8\n580F1000 00000000\n580F1000 000000D0\n580F1000 00000090\n780F0000 00000094\n640F0000 00000000 00000000\n\n",
+        "[Moon jump (hold B)]": "[Moon jump (hold B)]\n80000002\n04000000 01AC2668 1E249000\n21000000\n04000000 01AC2668 1E203900\n20000000\n\n",
+        "[DebugManager disableEnemyRadio]": "[DebugManager disableEnemyRadio]\n580F0000 06196980\n580F1000 000000B8\n580F1000 00000000\n580F1000 00000048\n780F0000 00000060\n610F0000 00000000 00000001\n\n"
+    }
+}

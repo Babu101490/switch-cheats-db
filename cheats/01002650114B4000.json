@@ -1,6 +1,6 @@
 {
     "95CCD8C368E39EA1": {
-        "[Breeze beta66 \u7a76\u6975\u30bf\u30a4\u30ac\u30fc\u30d8\u30ea 1.4.0 TID: 01002650114B4000 BID: 95CCD8C368E39EA1]": "[Breeze beta66 \u7a76\u6975\u30bf\u30a4\u30ac\u30fc\u30d8\u30ea 1.4.0 TID: 01002650114B4000 BID: 95CCD8C368E39EA1]\n\n",
+        "[Breeze beta66 究極タイガーヘリ 1.4.0 TID: 01002650114B4000 BID: 95CCD8C368E39EA1]": "[Breeze beta66 究極タイガーヘリ 1.4.0 TID: 01002650114B4000 BID: 95CCD8C368E39EA1]\n\n",
         "[Tiger Heli(Arcade Only)]": "[Tiger Heli(Arcade Only)]\n20000000\n\n",
         "[Inf.Lives]": "[Inf.Lives]\n01100000 009CD21B 0000000A\n\n",
         "[Inf.Bombs]": "[Inf.Bombs]\n580F0000 00F56388 \n580F1000 00000010 \n580F1000 000000C8 \n580F1000 00000070 \n780F0000 00000221 \n610F0000 00000000 00000009\n\n",
@@ -30,6 +30,15 @@
         "[Always Fire Punch]": "[Always Fire Punch]\n01100000 009CD238 00000006 \n01100000 009CD243 0000008A\n\n",
         "[Always Super Punch]": "[Always Super Punch]\n01100000 009CD238 0000000E \n01100000 009CD243 0000008C\n\n",
         "[Guardian]": "[Guardian]\n20000000\n\n",
-        "[Original Code by \u30cd\u30aa\u2022\u30b0\u30e9\u30f3\u30be\u30f3]": "[Original Code by \u30cd\u30aa\u2022\u30b0\u30e9\u30f3\u30be\u30f3]\n20000000\n\n"
+        "[Original Code by ネオ•グランゾン]": "[Original Code by ネオ•グランゾン]\n20000000\n\n",
+        "[Inf.Lives (NXCheatCode)]": "[Inf.Lives (NXCheatCode)]\n580F0000 00F56388\n580F1000 00000010\n580F1000 000000C8\n580F1000 00000070\n780F0000 0000022A\n610F0000 00000000 00000009\n\n",
+        "[Inf.Lives (NXCheatCode 2)]": "[Inf.Lives (NXCheatCode 2)]\n01100000 009CD21D 0000000A\n\n",
+        "[Inf.Energy (NXCheatCode)]": "[Inf.Energy (NXCheatCode)]\n01100000 009CD239 00000004\n\n",
+        "[Inf.Ammo Time (NXCheatCode)]": "[Inf.Ammo Time (NXCheatCode)]\n01100000 009CD23B 00000020\n\n",
+        "[One Hit Kill Boss (NXCheatCode)]": "[One Hit Kill Boss (NXCheatCode)]\n01100000 009CD23A 00000000\n\n",
+        "[Always Laser (NXCheatCode)]": "[Always Laser (NXCheatCode)]\n01100000 009CD252 00000002\n\n",
+        "[Always Speed Punch (NXCheatCode)]": "[Always Speed Punch (NXCheatCode)]\n01100000 009CD23C 00000002\n01100000 009CD247 00000088\n\n",
+        "[Always Fire Punch (NXCheatCode)]": "[Always Fire Punch (NXCheatCode)]\n01100000 009CD23C 00000006\n01100000 009CD247 0000008A\n\n",
+        "[Always Super Punch (NXCheatCode)]": "[Always Super Punch (NXCheatCode)]\n01100000 009CD23C 0000000E\n01100000 009CD247 0000008C\n\n"
     }
 }

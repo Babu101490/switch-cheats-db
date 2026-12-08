@@ -27,6 +27,16 @@
         "[Have Angler Key]": "[Have Angler Key]\n400F0000 00000000 00000B12\n610F01C0 00000000 00000001\n\n",
         "[Have Face Key]": "[Have Face Key]\n400F0000 00000000 00000B13\n610F01C0 00000000 00000001\n\n",
         "[Have Bird Key]": "[Have Bird Key]\n400F0000 00000000 00000B14\n610F01C0 00000000 00000001\n\n",
-        "[Credits: crazy_p]": "[Credits: crazy_p]\n00000000 00000000 00000000\n\n"
+        "[Credits: crazy_p]": "[Credits: crazy_p]\n00000000 00000000 00000000\n\n",
+        "[(L+A) Air Walk | (L+R) Reset]": "[(L+A) Air Walk | (L+R) Reset]\n80000041\n400F0000 00000000 00000214\n610F01C0 00000000 00000001\n20000000\n800000C0\n400F0000 00000000 00000214\n610F01C0 00000000 00000000\n20000000\n\n",
+        "[999 Coins]": "[999 Coins]\n400F0000 00000000 00000262\n620F01C0 00000000 00000999\n\n",
+        "[Aspect Ratio 4:3 (ibnux)]": "[Aspect Ratio 4:3 (ibnux)]\n580C0000 007F46C0\n580C1000 00000020\n580C1000 000000C0\n580C1000 00002188\n780C0000 0000008C\n640C0000 00000000 3FC00000\n\n",
+        "[Inf. Lives]": "[Inf. Lives]\n400F0000 00000000 0000022C\n610F01C0 00000000 00000099\n\n",
+        "[Inf. Star Power]": "[Inf. Star Power]\n400F0000 00000000 00000271\n610F01C0 00000000 000000FF\n\n",
+        "[Inf. Time]": "[Inf. Time]\n400F0000 00000000 00000254\n620F01C0 00000000 00000999\n\n",
+        "[Play as: Big Mario]": "[Play as: Big Mario]\n400F0000 00000000 00000216\n610F01C0 00000000 00000001\n\n",
+        "[Play as: Fire Power Mario]": "[Play as: Fire Power Mario]\n400F0000 00000000 00000216\n610F01C0 00000000 00000003\n\n",
+        "[Play as: Flying Mario]": "[Play as: Flying Mario]\n400F0000 00000000 00000216\n610F01C0 00000000 00000002\n\n",
+        "[Play as: Small Mario]": "[Play as: Small Mario]\n400F0000 00000000 00000216\n610F01C0 00000000 00000000\n\n"
     }
 }

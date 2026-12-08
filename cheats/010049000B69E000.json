@@ -12,5 +12,12 @@
     "attribution": {
         "Black Future 88 ver 1.0.0 by ZiT.txt": "Simple codes. Most of the time Unlimited Health does not work! I do not know how to make pointers, sorry!\n",
         "Black Future 88 v1.0.0 and v1.0.2 by DaBlackDeath.txt": "Turn on the cheat code after the stage starts."
+    },
+    "2043BBAEFB60F64C": {
+        "[a]": "[a]\n04000000 00469C78 AA1F03E2\n\n",
+        "[ncd]": "[ncd]\n580F0000 03F0E0E8\n580F1000 000000B8\n580F1000 00000000\n580F1000 00000020\n580F1000 00000020\n580F1000 000000A8\n580F1000 00000028\n580F1000 00000020\n580F1000 00000018\n580F1000 00000018\n780F0000 00000030\n680F0000 00000000 00000000\n\n",
+        "[TimelineRunner CompleteAt]": "[TimelineRunner CompleteAt]\n580F0000 03F0E0E8\n580F1000 000000B8\n580F1000 00000000\n580F1000 00000020\n580F1000 00000020\n580F1000 00000058\n780F0000 00000018\n640F0000 00000000 7F7FFFFF\n\n",
+        "[CharacterController2D OwnerJumps]": "[CharacterController2D OwnerJumps]\n580F0000 03F0E0E8\n580F1000 000000B8\n580F1000 00000000\n580F1000 00000020\n580F1000 00000020\n580F1000 00000090\n780F0000 00000088\n610F0000 00000000 00000001\n\n",
+        "[cd time left 0]": "[cd time left 0]\n04000000 00248EE4 1E20BC20\n04000000 00248EE4 1E2703E0\n\n"
     }
 }

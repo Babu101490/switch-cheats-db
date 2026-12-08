@@ -1,0 +1,8 @@
+{
+    "9B469F8A055CC727": {
+        "[diamon on stage]": "[diamon on stage]\n08100000 AFCAEE20 408F4000 00000000\n\n",
+        "[diamon on shop]": "[diamon on shop]\n08100000 AFCAEE30 412E8480 00000000\n\n",
+        "[star sphere on shop]": "[star sphere on shop]\n08100000 AFCAF370 40C38800 00000000\n\n",
+        "[Bomb]": "[Bomb]\n580F0000 016774E0\n580F1000 00000048\n580F1000 00000010\n580F1000 00000400\n580F1000 00000000\n580F1000 00000090\n780F0000 00000010\n680F0000 40590000 00000000\n\n"
+    }
+}

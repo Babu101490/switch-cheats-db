@@ -5,7 +5,9 @@
         "[Blood]": "[Blood]\n041E0000 34B497A0 0000270F\n\n",
         "[Libra]": "[Libra]\n041E0000 34B497A8 0000270F\n\n",
         "[Blood - ability points]": "[Blood - ability points]\n041E0000 34B497B0 0000270F\n\n",
-        "[Servan Evo. pts]": "[Servan Evo. pts]\n041E0000 34b49884 0000270F\n\n"
+        "[Servan Evo. pts]": "[Servan Evo. pts]\n041E0000 34b49884 0000270F\n\n",
+        "[Blood Max]": "[Blood Max]\n04100000 34B45CF0\n0098967F\n\n",
+        "[Libra Max]": "[Libra Max]\n04100000 34B45CF8\n0098967F\n\n"
     },
     "attribution": {
         "Night of Azure Bride.txt": ""

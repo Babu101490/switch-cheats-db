@@ -6,5 +6,9 @@
     },
     "attribution": {
         "Final Light, The Prison ver 1.0.0 by ZiT.txt": "Invincible is only useful for blows."
+    },
+    "352D01C0D629B74F": {
+        "[Unlimited money]": "[Unlimited money]\n02100000 0D0CC8D4 0000270F\n02100000 ADABB714 0000270F\n\n",
+        "[Unlimited resurrections]": "[Unlimited resurrections]\n01100000 ADA9EDD4 00000009\n\n"
     }
 }

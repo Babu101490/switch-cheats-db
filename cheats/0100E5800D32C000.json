@@ -6,5 +6,10 @@
     },
     "attribution": {
         "Zombieland Double Tap Road Trip by patjenova.txt": ""
+    },
+    "ECA39AD294492A40": {
+        "[Inf Ammo]": "[Inf Ammo]\n04000000 00317CD0 D503201F\n04000000 0038C19C D503201F\n\n",
+        "[Inf Ammo (off)]": "[Inf Ammo (off)]\n04000000 00317CD0 51000508\n04000000 0038C19C 51000508\n\n",
+        "[INf Health]": "[INf Health]\n04000000 0031EB60 D65F03C0\n\n"
     }
 }

@@ -64,5 +64,15 @@
     "attribution": {
         "Children of Morta v1.0.0 by DaBlackDeath and ZiT ver 1.0.9 by patjenova 1.0.7 and 1.0.8 Patjenova.txt": "",
         "Children of Morta.txt": "By cucholix, sds\n\nIncluded in the text file:\nOverall Resolution Cheats from [360p] up to [1080p]\n|Need OC|"
+    },
+    "BE1567AA62082A4D": {
+        "[Cheats by TomSwitch]": "[Cheats by TomSwitch]\n04000000 000DD90C BD406A60\n\n",
+        "[player hp full enemy hp 1]": "[player hp full enemy hp 1]\n04000000 000DD90C BD406A60\n04000000 000DD90C 14C84CAB\n04000000 032F0BB8 A9376BF9\n04000000 032F0BBC F9405679\n04000000 032F0BC0 340000D9\n04000000 032F0BC4 1800015A\n04000000 032F0BC8 B9006A7A\n04000000 032F0BCC A9776BF9\n04000000 032F0BD0 BD406A60\n04000000 032F0BD4 1737B34F\n04000000 032F0BD8 B9406A7A\n04000000 032F0BDC 34FFFF9A\n04000000 032F0BE0 5280003A\n04000000 032F0BE4 B9006A7A\n04000000 032F0BE8 17FFFFF9\n04000000 032F0BEC 447A0000\n\n",
+        "[Ability no Cooldown off]": "[Ability no Cooldown off]\n04000000 0183B890 A9BE4FF4\n04000000 0183B894 A9017BFD\n\n",
+        "[Ability no Cooldown]": "[Ability no Cooldown]\n04000000 0183B890 52800020\n04000000 0183B894 D65F03C0\n\n"
+    },
+    "592DE2F107EC8646": {
+        "[get merv x9999999 on collect]": "[get merv x9999999 on collect]\n04000000 0051B258 5292CFE9\n04000000 0051B25C 72A01309\n\n",
+        "[get souls x9999 on collect]": "[get souls x9999 on collect]\n04000000 001E870C 5284E1F5\n\n"
     }
 }

@@ -1,0 +1,8 @@
+{
+    "C344D05E28A9063C": {
+        "[ammo no dec]": "[ammo no dec]\n04000000 0180E58C 51000508\n04000000 0180E58C 51000108\n\n",
+        "[hp no dec]": "[hp no dec]\n04000000 017BAD60 D10343FF\n04000000 017BAD60 D65F03C0\n\n",
+        "[base damage 1000]": "[base damage 1000]\n04000000 018BB354 945FD0DF\n04000000 018BB354 52807D00\n\n",
+        "[Off enable]": "[Off enable]\n04000000 0180E58C 51000508\n04000000 017BAD60 D10343FF\n04000000 018BB354 945FD0DF\n\n"
+    }
+}

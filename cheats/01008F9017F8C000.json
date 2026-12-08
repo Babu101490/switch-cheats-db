@@ -1,5 +1,14 @@
 {
     "attribution": {
         "They Always Run   by Tomswitch.txt": "Note: Some cheats are worked only in some stages.\nIf you found any one of them don't work properly, you may simply delete that code."
+    },
+    "044BED84A37A2F63": {
+        "[Money x256]": "[Money x256]\n04000000 0192F99C 0B132101\n\n",
+        "[Ammo no decrease]": "[Ammo no decrease]\n04000000 019D324C 2A1703E8\n\n"
+    },
+    "14485C26D327F52A": {
+        "[One hit kill]": "[One hit kill]\n04000000 017CE210 145D9588\n04000000 02F33830 A9376BF9\n04000000 02F33834 18000159\n04000000 02F33838 B9402E7A\n04000000 02F3383C 6B19035F\n04000000 02F33840 540000A0\n04000000 02F33844 1E2703E9\n04000000 02F33848 BD002A69\n04000000 02F3384C A9776BF9\n04000000 02F33850 17A26A71\n04000000 02F33854 B9002A7A\n04000000 02F33858 17FFFFFD\n04000000 02F3385C 43820000\n\n",
+        "[Money add when buy]": "[Money add when buy]\n04000000 017E0CC8 0B150101\n\n",
+        "[Ammo 60]": "[Ammo 60]\n04000000 019AFFFC 52800788\n\n"
     }
 }

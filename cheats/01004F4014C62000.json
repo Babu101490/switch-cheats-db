@@ -24,7 +24,8 @@
         "[Inf Gyrocopter Fuel (off)]": "[Inf Gyrocopter Fuel (off)]\n040A0000 0184DEAC 1E203900\n\n",
         "[12# Quick Destroy]": "[12# Quick Destroy]\n040A0000 016478E0 1E2703E0\n\n",
         "[Quick Destroy (off)]": "[Quick Destroy (off)]\n040A0000 016470D0 BD406C00\n\n",
-        "[13# Quick Build]": "[13# Quick Build]\n040A0000 016470D8 442F0000\n040A0000 016470D0 1C000040\n\n"
+        "[13# Quick Build]": "[13# Quick Build]\n040A0000 016470D8 442F0000\n040A0000 016470D0 1C000040\n\n",
+        "[Quick Destroy (off) (NXCheatCode)]": "[Quick Destroy (off) (NXCheatCode)]\n040A0000 016478E0 1E283800\n\n"
     },
     "attribution": {
         "Stranded Deep ver 1.0.1 by patjenova.txt": "[For EXP rate: 05,09,0D,12,15,19,1D,etc can be used]\n[Created by Eiffel2018]"

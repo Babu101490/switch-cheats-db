@@ -1,0 +1,29 @@
+{
+    "C1BC80C4531DC9DF": {
+        "[Inf.Credits]": "[Inf.Credits]\n580F0000 011C1C88\n780F0000 00009002\n610F0000 00000000 00000009\n\n",
+        "[1P Invincibility]": "[1P Invincibility]\n580F0000 011C1C88\n780F0000 0000759B\n620F0000 00000000 000008F9\n580F0000 011C1C88\n780F0000 000075A3\n620F0000 00000000 00000060\n580F0000 011C1C88\n780F0000 00007C71\n620F0000 00000000 000008F9\n580F0000 011C1C88\n780F0000 00007C79\n620F0000 00000000 00000060\n\n",
+        "[1P Inf.Lives]": "[1P Inf.Lives]\n580F0000 011C1C88\n780F0000 00006428\n610F0000 00000000 0000000A\n\n",
+        "[2P Inf.Lives]": "[2P Inf.Lives]\n580F0000 011C1C88\n780F0000 00006528\n610F0000 00000000 0000000A\n\n",
+        "[1P Inf.Bombs]": "[1P Inf.Bombs]\n580F0000 011C1C88\n780F0000 0000642E\n610F0000 00000000 00000007\n\n",
+        "[2P Inf.Bombs]": "[2P Inf.Bombs]\n580F0000 011C1C88\n780F0000 0000652E\n610F0000 00000000 00000007\n\n",
+        "[1P Max Shot Power]": "[1P Max Shot Power]\n580F0000 011C1C88\n780F0000 0000647E\n610F0000 00000000 00000007\n\n",
+        "[2P Max Shot Power]": "[2P Max Shot Power]\n580F0000 011C1C88\n780F0000 0000657E\n610F0000 00000000 00000007\n\n",
+        "[1P Select Weapon(0=Fighter,1=Gerwalk,2=Battroid,3Armred-V)]": "[1P Select Weapon(0=Fighter,1=Gerwalk,2=Battroid,3Armred-V)]\n580F0000 011C1C88\n780F0000 00006456\n610F0000 00000000 00000003\n\n",
+        "[2P Select Weapon(0=Fighter,1=Gerwalk,2=Battroid,3Armred-V)]": "[2P Select Weapon(0=Fighter,1=Gerwalk,2=Battroid,3Armred-V)]\n580F0000 011C1C88\n780F0000 00006556\n610F0000 00000000 00000000\n\n",
+        "[Original Code by ネオ•グランゾン]": "[Original Code by ネオ•グランゾン]\n20000000\n\n"
+    },
+    "C4BEE1ED34068E68": {
+        "[Inf.Credits]": "[Inf.Credits]\n580F0000 011C5C88\n780F0000 00009002\n610F0000 00000000 00000009\n\n",
+        "[1P Invincibility]": "[1P Invincibility]\n580F0000 011C5C88\n780F0000 0000642C\n620F0000 00000000 00000060\n\n",
+        "[2P Invincibility]": "[2P Invincibility]\n580F0000 011C5C88\n780F0000 0000652C\n620F0000 00000000 00000060\n\n",
+        "[1P Inf.Lives]": "[1P Inf.Lives]\n580F0000 011C5C88\n780F0000 00006428\n610F0000 00000000 0000000A\n\n",
+        "[2P Inf.Lives]": "[2P Inf.Lives]\n580F0000 011C5C88\n780F0000 00006528\n610F0000 00000000 0000000A\n\n",
+        "[1P Inf.Bombs]": "[1P Inf.Bombs]\n580F0000 011C5C88\n780F0000 0000642E\n610F0000 00000000 00000007\n\n",
+        "[2P Inf.Bombs]": "[2P Inf.Bombs]\n580F0000 011C5C88\n780F0000 0000652E\n610F0000 00000000 00000007\n\n",
+        "[1P Max Shot Power]": "[1P Max Shot Power]\n580F0000 011C5C88\n780F0000 0000647E\n610F0000 00000000 00000007\n\n",
+        "[2P Max Shot Power]": "[2P Max Shot Power]\n580F0000 011C5C88\n780F0000 0000657E\n610F0000 00000000 00000007\n\n",
+        "[1P Select Weapon(0=Fighter,1=Gerwalk,2=Battroid,3Armred-V)]": "[1P Select Weapon(0=Fighter,1=Gerwalk,2=Battroid,3Armred-V)]\n580F0000 011C5C88\n780F0000 00006456\n610F0000 00000000 00000003\n\n",
+        "[2P Select Weapon(0=Fighter,1=Gerwalk,2=Battroid,3Armred-V)]": "[2P Select Weapon(0=Fighter,1=Gerwalk,2=Battroid,3Armred-V)]\n580F0000 011C5C88\n780F0000 00006556\n610F0000 00000000 00000003\n\n",
+        "[Original Code by ネオ•グランゾン]": "[Original Code by ネオ•グランゾン]\n20000000\n\n"
+    }
+}

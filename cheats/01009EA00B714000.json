@@ -42,5 +42,30 @@
     },
     "attribution": {
         "Horizon Chase Turbo 1.1.0 eshop version by DaBlackDeath.txt": ""
+    },
+    "819E5FAED7CB2E4C": {
+        "[All Cars Unlocked - OFF]": "[All Cars Unlocked - OFF]\n01000000 000F5C2E 00000000\n\n",
+        "[All Cars Unlocked - ON]": "[All Cars Unlocked - ON]\n01000000 000F5C2E 00000080\n\n",
+        "[No Collision - OFF]": "[No Collision - OFF]\n04000000 002DB3C0 A9BD57F6\n\n",
+        "[No Collision - ON]": "[No Collision - ON]\n04000000 002DB3C0 D65F03C0\n\n",
+        "[Race Pos1 - OFF]": "[Race Pos1 - OFF]\n04000000 002D8990 B9410400\n\n",
+        "[Race Pos1 - ON]": "[Race Pos1 - ON]\n04000000 002D8990 52800000\n\n",
+        "[UNL Fuel - OFF]": "[UNL Fuel - OFF]\n01000000 00144251 0000002A\n\n",
+        "[UNL Fuel - ON]": "[UNL Fuel - ON]\n01000000 00144251 00000022\n\n",
+        "[UNL Nitro - OFF]": "[UNL Nitro - OFF]\n04000000 002DE9C0 B9402000\n\n",
+        "[UNL Nitro - ON]": "[UNL Nitro - ON]\n04000000 002DE9C0 52800120\n\n"
+    },
+    "DC0392FB78995746": {
+        "[All Cars Unlocked]": "[All Cars Unlocked]\n04000000 00154860 52800008\n\n",
+        "[UNL Fuel]": "[UNL Fuel]\n04000000 001F704C 1E282808\n\n",
+        "[UNL Nitro]": "[UNL Nitro]\n04000000 002C4380 52800120\n\n"
+    },
+    "FD04FC9F3849184D": {
+        "[All Cars Unlocked]": "[All Cars Unlocked]\n04000000 000F42FC 52800008\n\n",
+        "[All Race Coins Collected*]": "[All Race Coins Collected*]\n04000000 000DF2F0 B9405C00\n\n",
+        "[No Speed loss]": "[No Speed loss]\n04000000 002C2820 1E2703E0\n04000000 002C2840 1E2703E0\n04000000 002C2860 1E2703E0\n\n",
+        "[Race Pos1]": "[Race Pos1]\n04000000 00203F80 52800000\n\n",
+        "[UNL Fuel]": "[UNL Fuel]\n04000000 002C910C 1E282808\n\n",
+        "[UNL Nitro]": "[UNL Nitro]\n04000000 002AFE00 52800120\n\n"
     }
 }

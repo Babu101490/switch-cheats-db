@@ -4,7 +4,8 @@
         "[Years 5 through 7 too many studs]": "[Years 5 through 7 too many studs]\n581F0000 468127A8\n781F1000 000005CC\n641F1000 00000000 07270E00\n641F0000 00000000 07270E00\n\n",
         "[1to4 Inf Hearts]": "[1to4 Inf Hearts]\n580F0000 000034C8\n780F0000 33B8673C\n640F0000 00000000 04040000\n\n",
         "[5to7 Inf Hearts 3]": "[5to7 Inf Hearts 3]\n580F0000 000034C8\n780F0000 48CCDB50\n640F0000 00000000 00000808\n\n",
-        "[5to7 Studs 3]": "[5to7 Studs 3]\n580F0000 000034C8\n780F0000 468F1838\n640F0000 00000000 000F423F\n\n"
+        "[5to7 Studs 3]": "[5to7 Studs 3]\n580F0000 000034C8\n780F0000 468F1838\n640F0000 00000000 000F423F\n\n",
+        "[1to4 Inf Hearts (NXCheatCode)]": "[1to4 Inf Hearts (NXCheatCode)]\n580F0000 000034B8\n780F0000 33B8673C\n640F0000 00000000 04040000\n\n"
     },
     "attribution": {
         "Lego Harry Potter years 5 trough 7.txt": ""

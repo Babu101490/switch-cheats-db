@@ -25,6 +25,27 @@
         "[- Hyper Street Fighter II: The Anniversary Edition -]": "[- Hyper Street Fighter II: The Anniversary Edition -]\n00000000 00000000 00000000\n\n",
         "[P1 Inf. Super]": "[P1 Inf. Super]\n021C0000 05008690 00003000\n\n",
         "[- Warzard/Red Earth -]": "[- Warzard/Red Earth -]\n00000000 00000000 00000000\n\n",
-        "[Credits: crazy_p, TomSwitch]": "[Credits: crazy_p, TomSwitch]\n00000000 00000000 00000000\n\n"
+        "[Credits: crazy_p, TomSwitch]": "[Credits: crazy_p, TomSwitch]\n00000000 00000000 00000000\n\n",
+        "[P1 Inf. Health (tomvita)]": "[P1 Inf. Health (tomvita)]\n021C0000 0500846A 00000090\n\n",
+        "[P1 Inf. Special (tomvita)]": "[P1 Inf. Special (tomvita)]\n021C0000 050085FE 00000090\n\n",
+        "[Inf. Time (tomvita)]": "[Inf. Time (tomvita)]\n021C0000 050094A8 00000199\n\n",
+        "[Inf. Time (tomvita 2)]": "[Inf. Time (tomvita 2)]\n021C0000 05008EA8 00000199\n\n",
+        "[P1 Inf. Health (tomvita 2)]": "[P1 Inf. Health (tomvita 2)]\n041C0000 050084F0 01200120\n\n",
+        "[P1 Inf. Special (tomvita 2)]": "[P1 Inf. Special (tomvita 2)]\n021C0000 050085AA 00000090\n\n",
+        "[Inf. Time (tomvita 3)]": "[Inf. Time (tomvita 3)]\n01100000 050081A8 00000063\n\n",
+        "[P1 Inf. Health (tomvita 3)]": "[P1 Inf. Health (tomvita 3)]\n021C0000 05008284 00000098\n\n",
+        "[Inf. Time (tomvita 4)]": "[Inf. Time (tomvita 4)]\n021C0000 0500EC40 00009999\n\n",
+        "[P1 Inf. Health (tomvita 4)]": "[P1 Inf. Health (tomvita 4)]\n021C0000 050084E0 00000090\n\n",
+        "[Inf. Time (tomvita 5)]": "[Inf. Time (tomvita 5)]\n011C0000 05008229 00000099\n\n",
+        "[P1 Inf. Health (tomvita 5)]": "[P1 Inf. Health (tomvita 5)]\n021C0000 05008406 00000090\n\n",
+        "[Inf. Time (tomvita 6)]": "[Inf. Time (tomvita 6)]\n011C0000 05008C9D 00000099\n\n",
+        "[P1 Inf. Health (tomvita 6)]": "[P1 Inf. Health (tomvita 6)]\n02100000 04FF8406 00900090\n\n",
+        "[P1 Inf. Super (tomvita)]": "[P1 Inf. Super (tomvita)]\n02100000 04FF8690 00000000\n\n",
+        "[Inf. Time (tomvita 7)]": "[Inf. Time (tomvita 7)]\n01100000 04FF8C9D 00000099\n\n",
+        "[hp]": "[hp]\n02100000 04FF8598 01000090\n\n",
+        "[hp (tomvita)]": "[hp (tomvita)]\n580F0000 0661C588\n780F0000 000084F8\n620F0000 00280000 0100002B\n\n",
+        "[Import]": "[Import]\n580F0000 0661C588\n780F0000 00008366\n640F0000 00380000 002B002B\n\n",
+        "[heap]": "[heap]\n580F0000 070C7228\n640F0000 00000000 00004000\n\n",
+        "[Get offset]": "[Get offset]\n580F0000 070C7228\n580E0000 0661C588\n580C0000 050000A0\n\n"
     }
 }

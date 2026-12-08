@@ -8,7 +8,13 @@
         "[enemies no fire]": "[enemies no fire]\n04000000 00200B24 D65F03C0\n\n",
         "[enemies no fire off]": "[enemies no fire off]\n04000000 00200B24 6DBC23E9\n\n",
         "[1p to enemies invicible fire,explosion,others on]": "[1p to enemies invicible fire,explosion,others on]\n04000000 0177E2C0 D65F03C0\n\n",
-        "[1p to enemies invicible fire,explosion,others off]": "[1p to enemies invicible fire,explosion,others off]\n04000000 0177E2C0 F81D0FF5\n\n"
+        "[1p to enemies invicible fire,explosion,others off]": "[1p to enemies invicible fire,explosion,others off]\n04000000 0177E2C0 F81D0FF5\n\n",
+        "[player hp full]": "[player hp full]\n04000000 001E2658 BD019A60\n04000000 001E2658 146469BC\n04000000 01AFCD48 F9409661\n04000000 01AFCD4C B4000041\n04000000 01AFCD50 1C000060\n04000000 01AFCD54 BD019A60\n04000000 01AFCD58 179B9641\n04000000 01AFCD5C 43160000\n\n",
+        "[player hp full off]": "[player hp full off]\n04000000 001E2658 BD019A60\n\n",
+        "[unlock all weapons]": "[unlock all weapons]\n04000000 009EF9D0 39408000\n04000000 009EF9D0 144434F6\n04000000 01AFCDA8 A9376BF9\n04000000 01AFCDAC 180000B9\n04000000 01AFCDB0 39008019\n04000000 01AFCDB4 39408000\n04000000 01AFCDB8 A9776BF9\n04000000 01AFCDBC 17BBCB06\n04000000 01AFCDC0 00000001\n\n",
+        "[clear cheats below]": "[clear cheats below]\n580F0000 02C021A8\n580F1000 00000000\n580F1000 000000A0\n780F0000 00000038\n680F0000 00000000 00000000\n\n",
+        "[inf ammo]": "[inf ammo]\n580F0000 02C021A8\n580F1000 00000000\n580F1000 000000A0\n780F0000 0000003A\n610F0000 00000000 00000001\n\n",
+        "[no reload]": "[no reload]\n580F0000 02C021A8\n580F1000 00000000\n580F1000 000000A0\n780F0000 0000003B\n610F0000 00000000 00000001\n\n"
     },
     "attribution": {
         "Guns Gore and Cannoli 2 ver 1.0.4 by Xtatu.txt": ""

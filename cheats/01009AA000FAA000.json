@@ -12,6 +12,11 @@
         "[Shield]": "[Shield]\n01010000 006c763c 00000001\n\n",
         "[Bubble]": "[Bubble]\n01010000 006c763c 00000002\n\n",
         "[Flame]": "[Flame]\n01010000 006c763c 00000003\n\n",
-        "[Thunder]": "[Thunder]\n01010000 006c763c 00000004\n\n"
+        "[Thunder]": "[Thunder]\n01010000 006c763c 00000004\n\n",
+        "[1 Blue Orb To Win Checkpoint Bonus Stage Press L (ibnux)]": "[1 Blue Orb To Win Checkpoint Bonus Stage Press L (ibnux)]\n80000040\n01110000 2EC448C8 00000000\n20000000\n\n",
+        "[999 Rings Big Coin Bonus Stage Press R (ibnux)]": "[999 Rings Big Coin Bonus Stage Press R (ibnux)]\n80000080\n02110000 2EC4462C 000003E7\n20000000\n\n",
+        "[Max Rings]": "[Max Rings]\n580F0000 00494A48\n780F0000 000000EC\n640F0000 000003E7\n\n",
+        "[Max Score]": "[Max Score]\n580F0000 00494A48\n780F0000 000000FC\n640F0000 0098967F\n\n",
+        "[99 Lives (SXOS-DB)]": "[99 Lives (SXOS-DB)]\n580F0000 00494A48\n780F0000 000000F8\n640F0000 00000063\n\n"
     }
 }

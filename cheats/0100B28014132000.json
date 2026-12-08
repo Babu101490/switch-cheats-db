@@ -25,9 +25,19 @@
         "[L pad Invicible both]": "[L pad Invicible both]\n04000000 00D07470 A9BF7BFD\n80000040\n04000000 00D07470 D65F03C0\n20000000\n\n",
         "[always ice wind lightning hit on]": "[always ice wind lightning hit on]\n04000000 00CC6C60 D65F03C0\n\n",
         "[always ice wind lightning hit off]": "[always ice wind lightning hit off]\n04000000 00CC6C60 F81C0FF7\n\n",
-        "[1p hit kill]": "[1p hit kill]\n04000000 00E55B10 D65F03C0\n\n"
+        "[1p hit kill]": "[1p hit kill]\n04000000 00E55B10 D65F03C0\n\n",
+        "[INF EXP]": "[INF EXP]\n04100000 0A7B4B88 0098967F\n\n",
+        "[Inf Gold]": "[Inf Gold]\n04100000 01E2A444 000F423F\n\n",
+        "[INF MASTERY]": "[INF MASTERY]\n04100000 01E2A454 0098967F\n\n",
+        "[Inf Skill]": "[Inf Skill]\n04100000 01E2A450 000F423F\n\n"
     },
     "attribution": {
         "SAMURAI WARRIORS 5 ver 1.0.1 and 1.0.3 by xtatu.txt": "note: Infinite Jump can be used after learning double jump\n"
+    },
+    "60B4E42155E07989": {
+        "[1p invincible]": "[1p invincible]\n04000000 00CCCD70 D503201F\n\n",
+        "[enemies no attack off]": "[enemies no attack off]\n04000000 00EFA860 A9BD57F6\n\n",
+        "[enemies no attack on]": "[enemies no attack on]\n04000000 00EFA860 D65F03C0\n\n",
+        "[speed attack]": "[speed attack]\n04000000 00D1BC4C 1E2E1000\n\n"
     }
 }

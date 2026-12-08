@@ -26,9 +26,14 @@
         "[Infinite Magic 3p]": "[Infinite Magic 3p]\n02100000 9005A46C 00000101\n\n",
         "[Infinite Special 3p]": "[Infinite Special 3p]\n02100000 9005A45C 00000303\n\n",
         "[Infinite Magic 4p]": "[Infinite Magic 4p]\n02100000 9005A634 00000101\n\n",
-        "[Infinite Special 4p]": "[Infinite Special 4p]\n02100000 9005A624 00000303\n\n"
+        "[Infinite Special 4p]": "[Infinite Special 4p]\n02100000 9005A624 00000303\n\n",
+        "[Lincle Crossbows rapid inf Y]": "[Lincle Crossbows rapid inf Y]\n04000000 0073F344 C2800000\n\n"
     },
     "attribution": {
         "Zelda_Musou_Hyrule_All_Stars_DX by xtatuand ver 1.0.1 by kota7892.txt": "[]\n[most codes requires to leave/enter]\n[a location to be enabled]\n[]\n[max defense protect you from most]\n[damage. you can still die by]\n[falling deep or in some spikes]\n[BUT sometimes you get stuck when falling]\n[in holes or down the bottom ground]"
+    },
+    "00C2155000000000": {
+        "[hitanywhere mode]": "[hitanywhere mode]\n04000000 000ACF50 D65F03C0\n\n",
+        "[hitanywhere off]": "[hitanywhere off]\n04000000 000ACF50 D102C3FF\n\n"
     }
 }

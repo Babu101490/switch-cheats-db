@@ -11,5 +11,18 @@
     },
     "attribution": {
         "GROOVE COASTER WAI WAI PARTY ver 1.0.0 by ZiT.txt": "Invincible is only useful for blows."
+    },
+    "2C0A1EF7F60C432E": {
+        "[Cheats by tomswitch v0]": "[Cheats by tomswitch v0]\n20000002\n\n",
+        "[Off enable]": "[Off enable]\n04000000 0019DFA8 1A8AB108\n04000000 0007BCD4 B9426013\n04000000 0019DF84 0B010108\n\n",
+        "[max coins]": "[max coins]\n04000000 0019DFA8 1A8AB108\n04000000 0019DFA8 2A0A03E8\n\n",
+        "[no miss]": "[no miss]\n04000000 0007BCD4 B9426013\n04000000 0007BCD4 140F2737\n04000000 004459B0 18000073\n04000000 004459B4 B9026013\n04000000 004459B8 17F0D8C8\n04000000 004459BC 0000006E\n\n",
+        "[coin x4]": "[coin x4]\n04000000 0019DF84 0B010108\n04000000 0019DF84 0B010908\n\n"
+    },
+    "CFB78C2488245FF6": {
+        "[Cheats by tomswitch v0]": "[Cheats by tomswitch v0]\n20000002\n\n",
+        "[Off enable]": "[Off enable]\n04000000 0007BCD4 B9426013\n04000000 0019E144 0B010108\n\n",
+        "[no miss]": "[no miss]\n04000000 0007BCD4 B9426013\n04000000 0007BCD4 140F27A3\n04000000 00445B60 18000073\n04000000 00445B64 B9026013\n04000000 00445B68 17F0D85C\n04000000 00445B6C 0000000A\n\n",
+        "[coin x4]": "[coin x4]\n04000000 0019E144 0B010108\n04000000 0019E144 0B010908\n\n"
     }
 }

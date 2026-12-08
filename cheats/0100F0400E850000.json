@@ -22,7 +22,9 @@
         "[FOV 75]": "[FOV 75]\n04000000 014DE02C 42960000\n\n",
         "[FOV 80]": "[FOV 80]\n04000000 014DE02C 42A00000\n\n",
         "[FOV 85]": "[FOV 85]\n04000000 014DE02C 42AA0000\n\n",
-        "[FOV 90]": "[FOV 90]\n04000000 014DE02C 42B40000\n\n"
+        "[FOV 90]": "[FOV 90]\n04000000 014DE02C 42B40000\n\n",
+        "[Inf Ammo]": "[Inf Ammo]\n04070000 00D58E70 0B080009\n04070000 00D58E74 6B00013F\n04070000 00D58E78 5400004A\n04070000 00D58E7C 2A0003E9\n04070000 00D58E80 D65F03C0\n04070000 00D58E84 B9001567\n04070000 0063CCC0 941C706C\n\n",
+        "[Resource 7777 by Shop]": "[Resource 7777 by Shop]\n04070000 003D9F1C 5283CC21\n04070000 003DA078 5283CC21\n\n"
     },
     "attribution": {
         "Metro 2033 Redux Metro Last Light redux ver 1.0 by patjenova.txt": "Before going to a Mach disable codes. And you must be first at the beginning. ",

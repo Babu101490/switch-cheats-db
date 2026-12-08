@@ -6,7 +6,11 @@
         "[231 energy]": "[231 energy]\n01100000 019077b8 000000E7\n\n",
         "[231 looks]": "[231 looks]\n01100000 019077a8 000000E7\n\n",
         "[231 art]": "[231 art]\n01100000 01907798 000000E7\n\n",
-        "[231 culture]": "[231 culture]\n01100000 01907788 000000E7\n\n"
+        "[231 culture]": "[231 culture]\n01100000 01907788 000000E7\n\n",
+        "[ART MAX]": "[ART MAX]\n01100000 01907798\n0000005B\n\n",
+        "[CAPACITY MAX]": "[CAPACITY MAX]\n01100000 019077A8\n0000005B\n\n",
+        "[KNOWLEDGE MAX]": "[KNOWLEDGE MAX]\n01100000 01907788\n0000005B\n\n",
+        "[Physical MAX]": "[Physical MAX]\n01100000 019077B8\n0000005B\n\n"
     },
     "attribution": {
         "Summer sweet heart  by IMnoob.txt": ""

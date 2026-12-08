@@ -20,5 +20,11 @@
     },
     "attribution": {
         "Solar Ash.txt": "By Hazerou\n\nIncluded in the text file;\n\n\n[30 FPS / 60 FPS]\n[Enable / Disable Dynamic Resolution]\n[Dynamic Resolution Target FPS]\n[RRS]\n\n\nNotes;\n\n[RRS] is Render Resolution Scale and it disables Dynamic Resolution Function.\nPlease use;\nHandheld RRS for Handheld Mode.\nDocked RRS for Docked Mode.\nDon't activate them at the same time!"
+    },
+    "787FF5DAADBD445E": {
+        "[coin x16]": "[coin x16]\n04000000 007629B8 0B1602A8\n04000000 007629B8 0B1512C8\n\n",
+        "[record momentum]": "[record momentum]\n04000000 007A0850 AD410EA2\n04000000 007A0850 14C5C0F8\n04000000 03910C30 AD410EA2\n04000000 03910C34 A9376BF9\n04000000 03910C38 9001ACB9\n04000000 03910C3C 91230339\n04000000 03910C40 F81F8335\n04000000 03910C44 AD000F22\n04000000 03910C48 AD400F22\n04000000 03910C4C AD010EA2\n04000000 03910C50 AD410EA2\n04000000 03910C54 A9776BF9\n04000000 03910C58 173A3EFF\n\n",
+        "[keep momentum]": "[keep momentum]\n80000080\n04000000 03910C44 D503201F\n21000000\n04000000 03910C44 AD000F22\n20000000\n\n",
+        "[Off enable]": "[Off enable]\n04000000 007629B8 0B1602A8\n04000000 007A0850 AD410EA2\n\n"
     }
 }

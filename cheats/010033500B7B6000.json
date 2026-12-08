@@ -10,5 +10,20 @@
     },
     "attribution": {
         "Darkwood ver 1.0.4 by DaBkackDeath.txt": "Controls:\nZL + Left = Fireflower\nZL + Right = Style Specific Power-Up #1\nZL + Up = Style Specific Power-Up #2\nZL + Down = Mushroom (Hammer Suit for 3D World)"
+    },
+    "1CC75C05B5C0CB40": {
+        "[inf durability]": "[inf durability]\n04000000 004AF1A0 D65F03C0\n\n",
+        "[inf health - 1hit kill]": "[inf health - 1hit kill]\n04000000 002B5090 1E204001\n\n",
+        "[inf stamina]": "[inf stamina]\n04000000 0013EC8C 1E204020\n\n"
+    },
+    "207231A04B2F3744": {
+        "[inf durability]": "[inf durability]\n04000000 005BDF90 D65F03C0\n\n",
+        "[inf health - 1hit kill]": "[inf health - 1hit kill]\n04000000 003963D0 1E204001\n\n",
+        "[inf stamina]": "[inf stamina]\n04000000 0013ED8C 1E204020\n\n"
+    },
+    "39A33D59F1F2B841": {
+        "[inf durability]": "[inf durability]\n04000000 005C2830 D65F03C0\n\n",
+        "[inf health - 1hit kill]": "[inf health - 1hit kill]\n04000000 00368D70 1E204001\n\n",
+        "[inf stamina]": "[inf stamina]\n04000000 0013EC1C 1E204020\n\n"
     }
 }

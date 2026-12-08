@@ -7,7 +7,8 @@
         "[1P Max Sword Power]": "[1P Max Sword Power]\n01000000 012A3C21 00000078\n\n",
         "[1P Longer Sword Power Gauge]": "[1P Longer Sword Power Gauge]\n01000000 012A3CC7 00000082\n\n",
         "[CPU No Rage]": "[CPU No Rage]\n01000000 012A3C87 00000000\n\n",
-        "[CPU No Sword Power]": "[CPU No Sword Power]\n01000000 012A3E31 00000000\n\n"
+        "[CPU No Sword Power]": "[CPU No Sword Power]\n01000000 012A3E31 00000000\n\n",
+        "[Inf Time (ibnux)]": "[Inf Time (ibnux)]\n01000000 012A3993 00000058\n\n"
     },
     "attribution": {
         "ACA NeoGeo Samurai Shodown V Special ver 1.0.0 by Smoker1.txt": "Activate the code on the title screen."

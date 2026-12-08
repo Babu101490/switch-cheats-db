@@ -34,7 +34,12 @@
         "[Infinite Lives]": "[Infinite Lives]\n020F0000 0222C0E8 00000063\n\n",
         "[Infinite Star Bits]": "[Infinite Star Bits]\n020F0000 01BBFEC0 000003E7\n\n",
         "[Infinite Star Bits (Observatory Grounds)]": "[Infinite Star Bits (Observatory Grounds)]\n040F0000 0222C0EC 0000270F\n040F0000 02342B14 0000270F\n\n",
-        "[Infinite Coins]": "[Infinite Coins]\n020F0000 02316CF8 000003E7\n\n"
+        "[Infinite Coins]": "[Infinite Coins]\n020F0000 02316CF8 000003E7\n\n",
+        "[99 Lifes D-Left]": "[99 Lifes D-Left]\n80001000\n041F0000 0222C0E8 00000099\n041F0000 02336F6C 00000099\n\n",
+        "[999 Coins D-Down]": "[999 Coins D-Down]\n80008000\n041F0000 02316CF8 00000999\n041F0000 02331FC8 00000999\n041F0000 02331FCC 00000999\n\n",
+        "[9999 Luma Stars ingame L+D-Down]": "[9999 Luma Stars ingame L+D-Down]\n80008040\n041F0000 01BBFEC0 00009999\n041F0000 02333A28 00009999\n041F0000 02333A2C 00009999\n\n",
+        "[9999 Luma Stars Overseer D-Right]": "[9999 Luma Stars Overseer D-Right]\n80004000\n041F0000 0DE300EC 00009999\n041F0000 02341A38 00009999\n041F0000 02341A3C 00009999\n\n",
+        "[God Mode D-Up]": "[God Mode D-Up]\n80002000\n041F0000 0232C19C 00000099\n041F0000 0DF7E824 00000099\n\n"
     },
     "A638857E6DF584FF": {
         "[Super Mario 64 No Hits]": "[Super Mario 64 No Hits]\n02100000 38742A06 0000FFFF\n\n",

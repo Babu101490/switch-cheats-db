@@ -20,7 +20,16 @@
         "[enable option 1 (invincible)]": "[enable option 1 (invincible)]\n14060000 0120DF3C 00000002 \n04000000 0120DF3C 00000001 \n20000000\n\n",
         "[enable option 2 (time control)]": "[enable option 2 (time control)]\n80000010 \n04000000 0120DF3C 00000002 \n20000000\n\n",
         "[disable option 2(time control)]": "[disable option 2(time control)]\n80000020 \n04000000 0120DF3C 00000000 \n20000000\n\n",
-        "[time control mod stop to slow]": "[time control mod stop to slow]\n04000000 0120DF34 3DCCCCCD\n\n"
+        "[time control mod stop to slow]": "[time control mod stop to slow]\n04000000 0120DF34 3DCCCCCD\n\n",
+        "[1p invelcible mode]": "[1p invelcible mode]\n04000000 00020C14 D65F03C0\n\n",
+        "[combo99999999]": "[combo99999999]\n04000000 034E51B4 3B9AC9FF\n\n",
+        "[damage0]": "[damage0]\n04000000 034E51BC 00000000\n\n",
+        "[hitanywhere gun]": "[hitanywhere gun]\n04000000 00AFD470 D65F03C0\n\n",
+        "[hitanywhere weapon]": "[hitanywhere weapon]\n04000000 00AFD700 D65F03C0\n\n",
+        "[inf health+protection hit+damger0]": "[inf health+protection hit+damger0]\n04000000 0001D5CC D503201F\n\n",
+        "[inf jump]": "[inf jump]\n04000000 000312F4 D10543FF\n80000002 04000000 000312F4 D65F03C0\n20000000\n\n",
+        "[time0]": "[time0]\n04000000 034E51B0 00000000\n\n",
+        "[Witchs Recipes x99 (ibnux)]": "[Witchs Recipes x99 (ibnux)]\n01000000 034E49B4 00000063\n\n"
     },
     "F19B2E01E1794F93": {
         "[60 FPS (Default)]": "[60 FPS (Default)]\n580F0000 035039E0 \n780F0000 00000F14 \n640F0000 00000000 00000001\n\n",

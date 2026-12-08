@@ -31,7 +31,8 @@
         "[1P SPEED NORMAL]": "[1P SPEED NORMAL]\n04000000 0077EA78 1E2E1000\n\n",
         "[1P SPEED 0.75X]": "[1P SPEED 0.75X]\n04000000 0077EA78 1E2D1000\n\n",
         "[1P SPEED 1X]": "[1P SPEED 1X]\n04000000 0077EA78 1E2E1000\n\n",
-        "[1P SPEED 2X]": "[1P SPEED 2X]\n04000000 0077EA78 1E201000\n\n"
+        "[1P SPEED 2X]": "[1P SPEED 2X]\n04000000 0077EA78 1E201000\n\n",
+        "[Max Exp (lvl 40) (NXCheatCode)]": "[Max Exp (lvl 40) (NXCheatCode)]\n580F0000 016B78C0\n580F1000 00000120\n580F1000 00000008\n580F1000 00000318\n580F1000 00000058\n780F0000 00000360\n640F0000 00000000 001DB960\n\n"
     },
     "attribution": {
         "Kingdoms of Amalur Re Reckoning ver 1.02 by gamerjin and Xtatu.txt": "{Do not steal and distribute these cheats on another site. Exclusive to GBAtemp}",

@@ -26,5 +26,10 @@
     },
     "attribution": {
         "Super Mario 3D All-Star ver 1.0.0 by Spider-Man.txt": "Super Mario Allstars\nSuper Mario 3"
+    },
+    "BDD6DC7DA7A69290": {
+        "[No Health Damage]": "[No Health Damage]\n04000000 001C2AAC E1A00000\n\n",
+        "[Unlimited Bee Flight]": "[Unlimited Bee Flight]\n04000000 001EF430 E1A00000\n\n",
+        "[Unlimited Diving Air]": "[Unlimited Diving Air]\n04000000 00210EA4 E1A00000\n\n"
     }
 }

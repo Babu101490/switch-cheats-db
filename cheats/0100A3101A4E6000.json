@@ -7,6 +7,7 @@
         "[Coins, Keys, Gears x4]": "[Coins, Keys, Gears x4]\n04000000 000D7F20 0B020929\n\n",
         "[Coins, Keys, Gears x4 Off]": "[Coins, Keys, Gears x4 Off]\n04000000 000D7F20 0B020129\n\n",
         "[Coins, Keys, Gears No Decrease]": "[Coins, Keys, Gears No Decrease]\n04000000 000D99E8 4B020129\n\n",
-        "[Made by jhmiller]": "[Made by jhmiller]\n00000000 00000000 00000000\n\n"
+        "[Made by jhmiller]": "[Made by jhmiller]\n00000000 00000000 00000000\n\n",
+        "[Coins, Keys, Gears No Decrease (NXCheatCode)]": "[Coins, Keys, Gears No Decrease (NXCheatCode)]\n04000000 000D99E8 51000129\n\n"
     }
 }

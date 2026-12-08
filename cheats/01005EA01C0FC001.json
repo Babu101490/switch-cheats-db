@@ -11,9 +11,22 @@
         "[Handheld 540p]": "[Handheld 540p]\n04000000 007e5374 52807808\n04000000 007e5380 52804389\n\n",
         "[Handheld 504p]": "[Handheld 504p]\n04000000 007e5374 52807008\n04000000 007e5380 52803F09\n\n",
         "[Always Update Resolution (Turn On Always]": "[Always Update Resolution (Turn On Always]\n04000000 007e52e8 360003a0\n\n",
-        "[Always Update Resolution (Turn On Always)]": "[Always Update Resolution (Turn On Always)]\n04000000 007e52e8 360003a0\n\n"
+        "[Always Update Resolution (Turn On Always)]": "[Always Update Resolution (Turn On Always)]\n04000000 007e52e8 360003a0\n\n",
+        "[Off enable]": "[Off enable]\n04000000 01BBEE1C 1A89B108\n04000000 01B883EC BD465D00\n04000000 01EF4E04 1E202821\n\n",
+        "[ring]": "[ring]\n04000000 01BBF4CC 1A89B108\n04000000 01BBF4CC 1A89C108\n\n",
+        "[ mj]": "[ mj]\n04000000 01B827F0 F9418109\n80000002\n04000000 01B827F0 F9418109\n04000000 01B827F0 14E8296C\n04000000 0558CDA0 18000089\n04000000 0558CDA4 B9030509\n04000000 0558CDA8 F9418109\n04000000 0558CDAC 1717D692\n04000000 0558CDB0 41700000\n20000000\n\n",
+        "[boost]": "[boost]\n04000000 01B88A8C BD465D00\n04000000 01B88A8C 14E810CB\n04000000 0558CDB8 1C000060\n04000000 0558CDBC BD065D00\n04000000 0558CDC0 1717EF34\n04000000 0558CDC4 42C80000\n\n",
+        "[freeze time]": "[freeze time]\n04000000 01EF5074 1E202821\n04000000 01EF5074 D503201F\n\n"
     },
     "attribution": {
         "Sonic Generations.txt": "By Craftyawesome\nThe final code \"Always Update Resolution\" is needed for the resolution to actually change without (un)docking. \nThis includes booting the game (though if you convert to ips then likely not)\n"
+    },
+    "CF18321E388FE490": {
+        "[Off enable]": "[Off enable]\n04000000 01BBEE1C 1A89B108\n04000000 01B883EC BD465D00\n04000000 01EF4E04 1E202821\n\n",
+        "[ring]": "[ring]\n04000000 01BBEE1C 1A89B108\n04000000 01BBEE1C 1A89C108\n\n",
+        "[ mj]": "[ mj]\n04000000 01B82160 F9418109\n80000002\n04000000 01B82160 F9418109\n04000000 01B82160 14E82710\n04000000 0558BDA0 18000089\n04000000 0558BDA4 B9030509\n04000000 0558BDA8 F9418109\n04000000 0558BDAC 1717D8EE\n04000000 0558BDB0 41700000\n20000000\n\n",
+        "[boost]": "[boost]\n04000000 01B883EC BD465D00\n04000000 01B883EC 14E80E73\n04000000 0558BDB8 1C000060\n04000000 0558BDBC BD065D00\n04000000 0558BDC0 1717F18C\n04000000 0558BDC4 42C80000\n\n",
+        "[freeze time]": "[freeze time]\n04000000 01EF4E04 1E202821\n04000000 01EF4E04 D503201F\n\n",
+        "[Off enable (NXCheatCode)]": "[Off enable (NXCheatCode)]\n04000000 01BBEE1C 1A89B108\n04000000 01B883EC BD465D00\n\n"
     }
 }

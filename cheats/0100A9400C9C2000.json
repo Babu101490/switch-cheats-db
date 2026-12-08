@@ -151,7 +151,14 @@
         "[Tsubasa Stage Rank 20 activate the cheat and go into battle]": "[Tsubasa Stage Rank 20 activate the cheat and go into battle]\n021F0000 794A33BC 0000270F\n\n",
         "[Touma Stage Rank 20 activate the cheat and go into battle]": "[Touma Stage Rank 20 activate the cheat and go into battle]\n021F0000 794A371C 0000270F\n\n",
         "[Kiria Stage Rank 20 activate the cheat and go into battle]": "[Kiria Stage Rank 20 activate the cheat and go into battle]\n021F0000 794A3A7C 0000270F\n\n",
-        "[ITSUKI RESISTANCE dsrules Gamerjin]": "[ITSUKI RESISTANCE dsrules Gamerjin]\n041B0000 794A3034 00070007\n041B0000 794A3038 00070007\n041B0000 794A303C 00070007\n041B0000 794A3040 00070007\n041B0000 794A3044 00070007\n\n"
+        "[ITSUKI RESISTANCE dsrules Gamerjin]": "[ITSUKI RESISTANCE dsrules Gamerjin]\n041B0000 794A3034 00070007\n041B0000 794A3038 00070007\n041B0000 794A303C 00070007\n041B0000 794A3040 00070007\n041B0000 794A3044 00070007\n\n",
+        "[16 times experience (NXCheatCode)]": "[16 times experience (NXCheatCode)]\n04000000 000CB324 E081120A\n\n",
+        "[99 Melmarks (NXCheatCode)]": "[99 Melmarks (NXCheatCode)]\n021F0000 794ACBAE 00000063\n04000000 002855C8 E0810200\n\n",
+        "[Kiria Stats 255 out battle (NXCheatCode)]": "[Kiria Stats 255 out battle (NXCheatCode)]\n02100000 794A3A46 000000FF\n02100000 794A3A48 000000FF\n02100000 794A3A4A 000000FF\n02100000 794A3A4C 000000FF\n02100000 794A3A4E 000000FF\n02100000 794A3A50 000000FF\n02100000 794A3A52 00000005\n\n",
+        "[TOUMA RESISTANCE (NXCheatCode)]": "[TOUMA RESISTANCE (NXCheatCode)]\n041B0000 794A36F4 00070007\n041B0000 794A36F8 00070007\n041B0000 794A36FC 00070007\n041B0000 794A3700 00070007\n041B0000 794A3704 00070007\n\n",
+        "[Infinite Yen]": "[Infinite Yen]\n041F0000 794AC3A8 05F5E0FF\n\n",
+        "[Itens infinitos em batalha (Desativar)]": "[Itens infinitos em batalha (Desativar)]\n04000000 000CB264 E2400001\n\n",
+        "[todo item com manequim]": "[todo item com manequim]\n300E0000 000000DC\n01100000 794AC3AE 00000063\n78000000 00000001\n310E0000\n20000000\n\n"
     },
     "attribution": {
         "Tokyo Mirage Sessions #FE Encore (Asia) 91wii shrede by skettle.txt": "Items 20X deactivate after episode 5 starts and activate Items 0x to avoid crashing story mode ."

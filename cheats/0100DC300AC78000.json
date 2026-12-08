@@ -3,7 +3,10 @@
         "[Infinite HP]": "[Infinite HP]\n581f0000 940cb708\n781f0000 000002a0\n610f0000 00000000 0000000a\n\n",
         "[Infinite Shurikens]": "[Infinite Shurikens]\n04100000 940cb71c 00000009\n\n",
         "[Money 99999]": "[Money 99999]\n581f0000 940d8dc8\n581f1000 00000020\n581f1000 00000028\n781f0000 00000020\n640f0000 00000000 0001869f\n\n",
-        "[R button Moonjump]": "[R button Moonjump]\n80000080\n581f0000 940cb708\n781f0000 000002b4\n640f0000 00000000 41800000\n20000000\n\n"
+        "[R button Moonjump]": "[R button Moonjump]\n80000080\n581f0000 940cb708\n781f0000 000002b4\n640f0000 00000000 41800000\n20000000\n\n",
+        "[Infinite Health]": "[Infinite Health]\n01100000 9411AD20 0000000F\n\n",
+        "[Infinite Shurikens (Sharkive)]": "[Infinite Shurikens (Sharkive)]\n01100000 940CB71C 0000000F\n\n",
+        "[Infinite Health (SXOS-DB)]": "[Infinite Health (SXOS-DB)]\n01100000 9411AD20 00000007\n\n"
     },
     "D8E60563C302AA41": {
         "[Infinite HP]": "[Infinite HP]\n581f0000 9534bed8\n781f0000 000002b8\n610f0000 00000000 0000000a\n\n",

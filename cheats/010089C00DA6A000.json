@@ -27,7 +27,16 @@
         "[Enemy Not attacked(OFF: +button&LEFT ON: +button&RIGHT)]": "[Enemy Not attacked(OFF: +button&LEFT ON: +button&RIGHT)]\n80001400\n04000000 004AE8D4 4EA91D20\n20000000\n80004400\n04000000 004AE8D4 4EA91D21\n20000000\n\n",
         "[High Jump]": "[High Jump]\n580F0000 01ED8928\n580F1000 00000000\n580F1000 00000098\n580F1000 00000018\n580F1000 000006D0\n780F0000 00000014\n640F0000 00000000 42900000\n\n",
         "[Invincible]": "[Invincible]\n580F0000 01ED8928\n580F1000 00000000\n580F1000 00000098\n580F1000 00000018\n580F1000 000006D0\n780F0000 000000C4\n640F0000 00000000 CFFFF71F\n\nCode:\n\n",
-        "[hit range 31x all characts]": "[hit range 31x all characts]\n04000000 000643B4 1E27F002\n\n"
+        "[hit range 31x all characts]": "[hit range 31x all characts]\n04000000 000643B4 1E27F002\n\n",
+        "[moving speed & attack speed 1.5x (NXCheatCode)]": "[moving speed & attack speed 1.5x (NXCheatCode)]\n04000000 004AE7E0 1E2F1000\n\n",
+        "[moving speed & attack speed 2x (NXCheatCode)]": "[moving speed & attack speed 2x (NXCheatCode)]\n04000000 004AE7E0 1E201000\n\n",
+        "[moving speed & attack speed 3x (NXCheatCode)]": "[moving speed & attack speed 3x (NXCheatCode)]\n04000000 004AE7E0 1E211000\n\n",
+        "[moving speed & attack speed reduction (NXCheatCode)]": "[moving speed & attack speed reduction (NXCheatCode)]\n04000000 004AE7E0 1E2E1000\n\n",
+        "[hit range 2x all characts (NXCheatCode)]": "[hit range 2x all characts (NXCheatCode)]\n04000000 000643B0 1E201002\n\n",
+        "[hit range 4x all characts (NXCheatCode)]": "[hit range 4x all characts (NXCheatCode)]\n04000000 000643B0 1E221002\n\n",
+        "[hit range 8x all characts (NXCheatCode)]": "[hit range 8x all characts (NXCheatCode)]\n04000000 000643B0 1E241002\n\n",
+        "[hit distance reduction (NXCheatCode)]": "[hit distance reduction (NXCheatCode)]\n04000000 000643B0 1E2E1002\n\n",
+        "[Invincible (ibnux)]": "[Invincible (ibnux)]\n580F0000 01ED8928\n580F1000 00000000\n580F1000 00000098\n580F1000 00000018\n580F1000 000006D0\n780F0000 000000C4\n640F0000 00000000 CFFFF71F\n\n"
     },
     "F9D1ECEBB1F2D952": {
         "[hit range 30x all characts]": "[hit range 30x all characts]\n04000000 00063910 1E27D002\n\n",

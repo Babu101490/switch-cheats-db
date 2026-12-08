@@ -1,0 +1,13 @@
+{
+    "F03D12A74ED4C14E": {
+        "[res qty 20]": "[res qty 20]\n04000000 0009C91C B94036D6\n04000000 0009C91C 14A05E05\n04000000 028B4130 A9376BF9\n04000000 028B4134 180000B9\n04000000 028B4138 B90036D9\n04000000 028B413C B94036D6\n04000000 028B4140 A9776BF9\n04000000 028B4144 175FA1F7\n04000000 028B4148 00000014\n\n",
+        "[fuel oxygen hall 100]": "[fuel oxygen hall 100]\n04000000 00139578 0B170108\n04000000 00139578 52800C88\n\n",
+        "[Off enable]": "[Off enable]\n04000000 0009C91C B94036D6\n04000000 00139578 0B170108\n\n",
+        "[For info]": "[For info]\n20000000\n\n",
+        "[HasResourceQuantity off]": "[HasResourceQuantity off]\n04000000 00188CB8 1A9FA7E0\n04000000 00188CB8 52800020\n\n",
+        "[create technology without no consumption off]": "[create technology without no consumption off]\n04000000 00188CD0 D10243FF\n\n",
+        "[create technology no consumption]": "[create technology no consumption]\n04000000 00188E7C 97FFF9F5\n04000000 00188E7C 97FFF8C5\n\n",
+        "[HasWorkingTechnology]": "[HasWorkingTechnology]\n04000000 00085870 04000000\n\n",
+        "[ end]": "[ end]\n20000001\n\n"
+    }
+}

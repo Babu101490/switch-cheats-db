@@ -9,7 +9,8 @@
         "[Invincible2]": "[Invincible2]\n580F0000 002C9F90\n780F0000 00000052\n610F0000 00000000 0000001C\n\n",
         "[Inf Life]": "[Inf Life]\n580F0000 002C9F90\n780F0000 00000068\n610F0000 00000000 00000004\n\n",
         "[Inf Bomb]": "[Inf Bomb]\n580F0000 002C9C48\n780F0000 00000000\n610F0000 00000000 00000063\n\n",
-        "[Inf Lives]": "[Inf Lives]\n580F0000 002C9C40\n\n"
+        "[Inf Lives]": "[Inf Lives]\n580F0000 002C9C40\n\n",
+        "[Inf Bar]": "[Inf Bar]\n580F0000 002C9A68\n780F0000 00000000\n610F0000 00000000 00000050\n\n"
     },
     "attribution": {
         "Gunlord x 1.0.0 made by merlin 555 and Zit.txt": ""

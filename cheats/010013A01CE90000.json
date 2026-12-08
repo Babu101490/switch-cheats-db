@@ -1,0 +1,14 @@
+{
+    "11438C2588BE2B48": {
+        "[ammo no dec]": "[ammo no dec]\n04000000 01834C9C D503201F\n04000000 01763C3C D503201F\n04000000 018350AC D503201F\n04000000 01764C14 D503201F\n\n",
+        "[ammo no dec off]": "[ammo no dec off]\n04000000 01834C9C 51000508\n04000000 01763C3C 51000442\n04000000 018350AC 51000508\n04000000 01764C14 51000529\n\n",
+        "[hp no dec]": "[hp no dec]\n04000000 01837C60 D503201F\n04000000 017639B0 D503201F\n\n",
+        "[hp no dec off]": "[hp no dec off]\n04000000 01837C60 1E293800\n04000000 017639B0 1E213800\n\n",
+        "[easy super]": "[easy super]\n04000000 018315FC 11019149\n\n",
+        "[easy super off]": "[easy super off]\n04000000 018315FC 0B090149\n\n",
+        "[life no dec]": "[life no dec]\n04000000 01837F8C 51000508\n04000000 01837F8C D503201F\n\n",
+        "[life no dec off]": "[life no dec off]\n04000000 01837F8C 51000508\n\n",
+        "[ohk]": "[ohk]\n04000000 017D3868 1E2703E0\n\n",
+        "[ohk off]": "[ohk off]\n04000000 017D3868 1E213800\n\n"
+    }
+}

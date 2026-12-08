@@ -17,7 +17,8 @@
     "EA84F555E2D0BC41": {
         "[Gravity hold b]": "[Gravity hold b]\n04000000 0068DF20 A9BE4FF4\n04000000 0068DEC0 A9BE4FF4\n80000002\n04000000 0068DF20 D65F03C0\n04000000 0068DEC0 D65F03C0\n20000000\n\n",
         "[#Never get attacked (On)]": "[#Never get attacked (On)]\n04000000 00684B10 D65F03C0\n\n",
-        "[#Never get attacked (Off)]": "[#Never get attacked (Off)]\n04000000 00684B10 D102C3FF\n\n"
+        "[#Never get attacked (Off)]": "[#Never get attacked (Off)]\n04000000 00684B10 D102C3FF\n\n",
+        "[Infinite Jump hold b]": "[Infinite Jump hold b]\n04000000 00BC5400 A9BE4FF4\n04000000 00BC53A0 A9BE4FF4\n80000002\n04000000 00BC5400 D65F03C0\n04000000 00BC53A0 D65F03C0\n20000000\n\n"
     },
     "attribution": {
         "Yooka-Laylee and the Impossible Lair ver 1.0.1 by patjenova.txt": "",

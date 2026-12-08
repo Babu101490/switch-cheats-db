@@ -9,7 +9,9 @@
         "[Unlock All Quest]": "[Unlock All Quest]\n04000000 002C7234 D503201F\n04000000 002C724C D503201F\n\n",
         "[Normal Quest]": "[Normal Quest]\n04000000 002C7234 946252C7\n04000000 002C724C 360005C0\n\n",
         "[Miss To Zero]": "[Miss To Zero]\n04000000 00334B4C 6B13001F\n\n",
-        "[Normal Miss]": "[Normal Miss]\n04000000 00334B4C 6B00027F\n\n"
+        "[Normal Miss]": "[Normal Miss]\n04000000 00334B4C 6B00027F\n\n",
+        "[Inf HP (NXCheatCode)]": "[Inf HP (NXCheatCode)]\n04000000 0027B610 D65F03C0\n\n",
+        "[Normal HP (NXCheatCode)]": "[Normal HP (NXCheatCode)]\n04000000 0027B610 F81A0FFB\n\n"
     },
     "61A564531B665643": {
         "[Inf HP]": "[Inf HP]\n04000000 0024EDF0 D65F03C0\n\n"

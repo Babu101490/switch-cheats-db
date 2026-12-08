@@ -8,7 +8,8 @@
         "[Speed Up (Hold ZR)]": "[Speed Up (Hold ZR)]\n80000200\n011F0000 021A0427 00000001\n20000000\n\n",
         "[Size (Hold ZL)]": "[Size (Hold ZL)]\n011F0000 021A0432 00000001\n80000100\n011F0000 021A0432 00000000\n20000000\n\n",
         "[Inf Lives]": "[Inf Lives]\n011F0000 021A08C4 00000009\n\n",
-        "[Speed Up]": "[Speed Up]\n011F0000 021A041D 00000005\n\n"
+        "[Speed Up]": "[Speed Up]\n011F0000 021A041D 00000005\n\n",
+        "[Invincible (NXCheatCode)]": "[Invincible (NXCheatCode)]\n011F0000 021A041C 00000010\n\n"
     },
     "0000000000000001": {
         "[Max Pow]": "[Max Pow]\n011F0000 021A0489 00000003\n\n",

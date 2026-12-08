@@ -1,7 +1,8 @@
 {
     "3FFE0E20EC5360DA": {
         "[Infinite health]": "[Infinite health]\n041F0000 5AF9A940 44A70000\n\n",
-        "[Infinite Money]": "[Infinite Money]\n041F0000 5AF9A928 3B9AC99C\n\n"
+        "[Infinite Money]": "[Infinite Money]\n041F0000 5AF9A928 3B9AC99C\n\n",
+        "[999 Clusters]": "[999 Clusters]\n580F0000 086B7180\n580F1000 00000664\n580F1000 000007A0\n780F0000 000004A4\n640F0000 00000000 000003E7\n\n"
     },
     "5AEE4A11A2391D4D": {
         "[01# Inf health]": "[01# Inf health]\n04100000 5A99A940 44FA0000\n\n",

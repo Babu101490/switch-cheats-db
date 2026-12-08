@@ -17,7 +17,15 @@
         "[1p invelcible mode]": "[1p invelcible mode]\n04000000 00020C14 D65F03C0\n\n",
         "[inf jump]": "[inf jump]\n04000000 000312F4 D10543FF\n80000002 04000000 000312F4 D65F03C0\n20000000\n\n",
         "[hitanywhere weapon]": "[hitanywhere weapon]\n04000000 00AFD700 D65F03C0\n\n",
-        "[unlimited Combo]": "[unlimited Combo]\n04000000 00062194 52A01309\n04000000 00062198 7292CFE9\n\n"
+        "[unlimited Combo]": "[unlimited Combo]\n04000000 00062194 52A01309\n04000000 00062198 7292CFE9\n\n",
+        "[Climax Mode]": "[Climax Mode]\n01000000 031FBF50 00000004\n\n",
+        "[Easy Mode]": "[Easy Mode]\n01000000 031FBF50 00000001\n\n",
+        "[Hard Mode]": "[Hard Mode]\n01000000 031FBF50 00000003\n\n",
+        "[Inf Halos]": "[Inf Halos]\n04000000 0320AE64 05F5E0FF\n\n",
+        "[Inf. Jumps]": "[Inf. Jumps]\n580F0000 010ACBF0\n780F0000 00000C30\n640F0000 00000000\n\n",
+        "[Inf. Magic]": "[Inf. Magic]\n04000000 0320AE5C 44480000\n\n",
+        "[Normal Mode]": "[Normal Mode]\n01000000 031FBF50 00000002\n\n",
+        "[Very Easy Mode]": "[Very Easy Mode]\n01000000 031FBF50 00000000\n\n"
     },
     "attribution": {
         "Bayonetta BY XTATU.txt": "?After the 2th person, please add +08 to the following code\n580F1000 00000020",

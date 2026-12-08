@@ -14,5 +14,9 @@
     "attribution": {
         "Blades of Time v1.2.191015 by DaBlackdeath.txt": "",
         "BladesOfTime.txt": ""
+    },
+    "333E26389D65CC97": {
+        "[GOD Mode - Disabled]": "[GOD Mode - Disabled]\n04000000 00062F28 39404100\n\n",
+        "[GOD Mode - Enabled]": "[GOD Mode - Enabled]\n04000000 00062F28 52800020\n\n"
     }
 }

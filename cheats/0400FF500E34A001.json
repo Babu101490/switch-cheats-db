@@ -1,0 +1,13 @@
+{
+    "BB7B2F62784F5FAA": {
+        "[Party HP stays full]": "[Party HP stays full]\n04000000 004D512C 1A88B288\n04000000 004D512C 2A0803F4\n\n",
+        "[Enemy one hit kill]": "[Enemy one hit kill]\n04000000 004D524C 0B130113\n04000000 004D524C 2A937D13\n\n",
+        "[Enemy damage x2]": "[Enemy damage x2]\n04000000 004D5234 531F7833\n\n",
+        "[Enemy damage x4]": "[Enemy damage x4]\n04000000 004D5234 531E7433\n\n",
+        "[Enemy damage x8]": "[Enemy damage x8]\n04000000 004D5234 531D7033\n\n",
+        "[Move speed x2]": "[Move speed x2]\n04000000 00448498 1E202800\n\n",
+        "[Move speed x4]": "[Move speed x4]\n04000000 00448498 1E202800\n04000000 004484A0 1E202800\n\n",
+        "[Moon jump (hold ZL in air)]": "[Moon jump (hold ZL in air)]\n04000000 00448D4C D65F03C0\n04000000 00448D40 4E20D420\n04000000 00448D44 3D805000\n04000000 00448D48 D65F03C0\n80000100\n04000000 00448D40 1E241000\n04000000 00448D44 6E0C0401\n04000000 00448D48 3D805001\n20000000\n\n",
+        "[Move speed normal (restore)]": "[Move speed normal (restore)]\n04000000 00448498 1E210800\n04000000 004484A0 1E210800\n\n"
+    }
+}

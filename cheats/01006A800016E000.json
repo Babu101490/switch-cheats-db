@@ -89,11 +89,33 @@
     },
     "FD471EB458C915E7": {
         "[9.999.999 Gold]": "[9.999.999 Gold]\n580F0000 0649E6D8\n780F1000 0006443C\n640F0000 00000000 0098967F\n\n",
-        "[9.999.999 Sp]": "[9.999.999 Sp]\n580F0000 0649E6D8\n780F1000 00131934\n680F0000 00000000 0098967F\n\n"
+        "[9.999.999 Sp]": "[9.999.999 Sp]\n580F0000 0649E6D8\n780F1000 00131934\n680F0000 00000000 0098967F\n\n",
+        "[999.999.999 Gold]": "[999.999.999 Gold]\n580F0000 0649E6D8\n780F1000 0006443C\n640F0000 00000000 3B9AC9FF\n\n",
+        "[999.999.999 Spirit Points]": "[999.999.999 Spirit Points]\n580F0000 0649E6D8\n780F1000 00131934\n680F0000 00000000 3B9AC9FF\n\n"
     },
     "attribution": {
         "Super Smash Bros Ultimate Ver 8.0.0 by Patjenova ver 10.1.0 by xtatu.txt": "Controls:\nZL + Left = Fireflower\nZL + Right = Style Specific Power-Up #1\nZL + Up = Style Specific Power-Up #2\nZL + Down = Mushroom (Hammer Suit for 3D World)",
         "Super smash bross by stoned ver 12.0.0 by xtatu 11.0.1 and 11.0.0 and 8.1.0 by xtatu ver 9.0 by xtatu.txt": "[From MAX-CHEATS.com by Stoned for Super Smash Bros Ultimate v1.0]\n\n[9.999.999 Gold]\n580F0000 0649E6D8\n780F1000 0006443C\n640F0000 00000000 0098967F\n\n[9.999.999 Sp]\n580F0000 0649E6D8\n780F1000 00131934\n680F0000 00000000 0098967F",
         "Super Smash Bros Ultimate.txt": "By Hazerou\n\nThe UI Speed is indeed noticeably slower when the game is locked at 30 FPS. But the Game Speed is Normal during actual gameplay. \n\nhttps://www.youtube.com/watch?v=YiPHIyfUjcA"
+    },
+    "2EF410F4D4D2D279": {
+        "[Always Bowser]": "[Always Bowser]\n08010000 06530A18\nC100100E DD2AFECC\n08020000 06530A20\nC100100E DD2AFECC\n08030000 065318A8\nC100100E DD2AFECC\n\n",
+        "[Giga Bowser]": "[Giga Bowser]\n08010000 06530A18\nC1005D0F 93DBBF13\n08020000 06530A20\nC1005D0F 93DBBF13\n08030000 065318A8\nC1005D0F 93DBBF13\n08040000 065318B0\nC1005D0F 93DBBF13\n\n",
+        "[Inf. Hp]": "[Inf. Hp]\n58000000 043D6A10\n78000000 00A62108\n68000000 00000000\n00000000\n\n",
+        "[Master Hand]": "[Master Hand]\n08010000 06530A18\nC1005113 89102CBF\n08020000 06530A20\nC1005113 89102CBF\n08030000 065318A8\nC1005113 89102CBF\n08040000 065318B0\nC1005113 89102CBF\n\n"
+    },
+    "343D891A4BCF0684": {
+        "[9.999.999 Gold]": "[9.999.999 Gold]\n580F0000 04F73200\n780F1000 0006443C\n640F0000 00000000 0098967F\n\n",
+        "[9.999.999 Sp]": "[9.999.999 Sp]\n580F0000 04F73200\n780F1000 00131934\n680F0000 00000000 0098967F\n\n"
+    },
+    "4590C9BB2C530754": {
+        "[Player 1 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]": "[Player 1 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]\n04000000 04CAB6BC\n\n",
+        "[Player 2 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]": "[Player 2 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]\n04000000 04CAB91C\n\n",
+        "[Player 3 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]": "[Player 3 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]\n04000000 04CABB7C\n\n",
+        "[Player 4 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]": "[Player 4 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]\n04000000 04CABDDC\n\n",
+        "[Player 5 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]": "[Player 5 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]\n04000000 04CAC03C\n\n",
+        "[Player 6 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]": "[Player 6 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]\n04000000 04CAC29C\n\n",
+        "[Player 7 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]": "[Player 7 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]\n04000000 04CAC4FC\n\n",
+        "[Player 8 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]": "[Player 8 Start Percent Modifier - X=CF000000 for Infinite HP, X=4F000000 for Any Hit is Instant Kill, X=00000000 for Normal Star]\n04000000 04CAC75C\n\n"
     }
 }

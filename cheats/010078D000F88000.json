@@ -252,5 +252,18 @@
         "Dragon Ball Xenoverse 2 for ver 1.16.1 by Patjenova v1.13.01.txt": "-INFO-\n\nFor the values to stick you need to do the following:\n\n    Start the game.\n    Enable the cheats on the main menu.\n    Select your save.\n    Once you've loaded into Conton City wait for it to finish save upon loading (look for the saving symbol on the bottom right, it will happen as soon as the screen stops being white).\n    Press the home button (you can go disable the cheats now if you want) and quit the game by pressing X on the closed game (if exit to the main menu or do anything that will save your game after it initially loads Conton City and saves then it will overwrite with your values before you entered the cheats).\n    Load into the game again normally and your cheats should have taken affect on your save.\n\nThanks to fadx",
         "Dragon Ball Xenoverse 2 Version 1.14.01 by Patjenova.txt": "Do not activate bojack if you did not do his first mission or your game will crash.\nSearch online for the clothes id. I don't have them. I only did 3 of my test outfits to check it out.",
         "DRAGON BALL Xenoverse 2 for Nintendo Switch.txt": "By Hazerou\n\n[FPS Toggle] Button Combos;\n\nPress R Stick + Left Dpad = 30 FPS\nPress R Stick + Right Dpad = 60 FPS\n\n\nFPS Cheats only works in Battles because 60 FPS is not a good experience during exploration mode (Handheld Mode + Max OC).\n\nAlso when using 60 FPS, Game Speed will slow down when FPS drops.\n\n\n--------------\n\nOlder versions:\n\n[FPS Toggle] Button Combos;\nR STICK + LEFT = [30 FPS For Use When Exploring]\nR STICK + RIGHT = [30 FPS For Use In Battle]\nR STICK + UP = [60 FPS]"
+    },
+    "5691DED1329C2CF7": {
+        "[100 Basic Attacks]": "[100 Basic Attacks]\n041F0000 54A2E968 00000064\n\n",
+        "[100 Ki Blast Supers]": "[100 Ki Blast Supers]\n041F0000 54A2E970 00000064\n\n",
+        "[100 Max Health]": "[100 Max Health]\n041F0000 54A2E960 00000064\n\n",
+        "[100 Max Ki]": "[100 Max Ki]\n041F0000 54A2E964 00000064\n\n",
+        "[100 Max Stamina]": "[100 Max Stamina]\n041F0000 54A2E974 00000064\n\n",
+        "[100 Strike Supers]": "[100 Strike Supers]\n041F0000 54A2E96C 00000064\n\n",
+        "[100,000,000 Total EXP]": "[100,000,000 Total EXP]\n041F0000 54A2E958 05F5E100\n\n",
+        "[100,000,000 TP]": "[100,000,000 TP]\n041F0000 54A100A8 05F5E100\n\n",
+        "[100,000,000 Zeni]": "[100,000,000 Zeni]\n041F0000 54A100A4 05F5E100\n\n",
+        "[9,999 Attribute Points]": "[9,999 Attribute Points]\n041F0000 54A2E95C 0000270F\n\n",
+        "[Level 99]": "[Level 99]\n041F0000 54A2E954 00000063\n\n"
     }
 }

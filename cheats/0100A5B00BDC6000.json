@@ -54,7 +54,13 @@
         "[Item Slot 1 HP Shout x98]": "[Item Slot 1 HP Shout x98]\n04100000 63C9E634 0000C4F1\n\n",
         "[Item Slot 1 Death Penalty x98]": "[Item Slot 1 Death Penalty x98]\n04100000 63C9E634 0000C4FE\n\n",
         "[Item Slot 1 Mystile x98]": "[Item Slot 1 Mystile x98]\n04100000 63C9E634 0000C51C\n\n",
-        "[Item Slot 1 Ribbon x98]": "[Item Slot 1 Ribbon x98]\n04100000 63C9E634 0000C532\n\n"
+        "[Item Slot 1 Ribbon x98]": "[Item Slot 1 Ribbon x98]\n04100000 63C9E634 0000C532\n\n",
+        "[Save Anywhere (NXCheatCode)]": "[Save Anywhere (NXCheatCode)]\n04100000 6920BCFB 00000000\n\n",
+        "[Press R to Fill Time Gauge (NXCheatCode)]": "[Press R to Fill Time Gauge (NXCheatCode)]\n80000080\n04100000 68DF3F14 0000FFFE\n04100000 68DF3F56 0000FFFE\n04100000 68DF3F9C 0000FFFE\n20000000\n\n",
+        "[No Random Encounters (NXCheatCode)]": "[No Random Encounters (NXCheatCode)]\n04100000 69207ED9 00000000\n\n",
+        "[Normal Random Encounters (NXCheatCode)]": "[Normal Random Encounters (NXCheatCode)]\n04100000 69207ED9 00000010\n\n",
+        "[More Random Encounters (NXCheatCode)]": "[More Random Encounters (NXCheatCode)]\n04100000 69207ED9 00000020\n\n",
+        "[Max AP After Battle]": "[Max AP After Battle]\n04100000 68DE96C4 05F5E0FF\n\n"
     },
     "CA4ED0693797F529": {
         "[Save Anywhere]": "[Save Anywhere]\n04100000 7715BCFB 00000000\n\n",
@@ -90,5 +96,10 @@
     },
     "attribution": {
         "Final Fantasy VII ver. 1.0.1 by lionheartwolf 1.2.0 by Patjenova.txt": "*Activate at the start of each mission\n*Sometimes enemies also have infinite life, disable it and in a few moments they can die."
+    },
+    "4D630AF93AC272DC": {
+        "[Barret max XP]": "[Barret max XP]\n04100000 699F424C 3B9AC9FF\n\n",
+        "[Cloud max XP]": "[Cloud max XP]\n04100000 699F41C8 3B9AC9FF\n\n",
+        "[max GIL]": "[max GIL]\n04100000 699F4CB4 3B9AC9FF\n\n"
     }
 }

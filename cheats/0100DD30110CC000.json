@@ -7,5 +7,9 @@
     },
     "attribution": {
         "Exit the Gungeon by TomSwitch.txt": "Ammo 255 don't always work. The other two seems to be consistent"
+    },
+    "0988BA5931F79147": {
+        "[Change Coin 9999]": "[Change Coin 9999]\n04000000 005FFCE4 5284E1F4\n\n",
+        "[Master Code]": "[Master Code]\n04000000 024AF510 F000C301\n04000000 024AF514 F907F834\n04000000 024AF518 AA1403E0\n04000000 024AF51C D65F03C0\n04000000 00D501BC 945D7CD5\n\n"
     }
 }

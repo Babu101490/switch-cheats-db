@@ -19,7 +19,8 @@
         "[attack]": "[attack]\n04000000 022FF718 00000003\n\n",
         "[exp]": "[exp]\n04000000 022FF910 000003E8\n\n",
         "[60 FPS]": "[60 FPS]\n04000000 0443E204 00000001\n\n",
-        "[30 FPS (Default)]": "[30 FPS (Default)]\n04000000 0443E204 00000002\n\n"
+        "[30 FPS (Default)]": "[30 FPS (Default)]\n04000000 0443E204 00000002\n\n",
+        "[off (NXCheatCode)]": "[off (NXCheatCode)]\n04000000 0022C710 1E220100\n\n"
     },
     "32153D9896AE0C7C": {
         "[60 FPS]": "[60 FPS]\n04000000 04129204 00000001\n\n",

@@ -10,7 +10,8 @@
         "[Unlock All Skins]": "[Unlock All Skins]\n04000000 010729C4 52800020\n\n",
         "[cpu no move]": "[cpu no move]\n04000000 01743E2C 1E27D000\n\n",
         "[car speed mod 1.75x]": "[car speed mod 1.75x]\n04000000 005D27F0 1E2F9001\n\n",
-        "[jump size mod 2x]": "[jump size mod 2x]\n04000000 00EB7738 1E201001\n\n"
+        "[jump size mod 2x]": "[jump size mod 2x]\n04000000 00EB7738 1E201001\n\n",
+        "[jump size mod1.75x]": "[jump size mod1.75x]\n04000000 00EB4A64 1E2F9000\n\n"
     },
     "20E862BD6C39D8AE": {
         "[RelicRace Crate add 30sec to freeze timer]": "[RelicRace Crate add 30sec to freeze timer]\n04000000 00FA25CC 1E27D000\n\n",
@@ -30,7 +31,8 @@
         "[Unlock N.Tropy]": "[Unlock N.Tropy]\n04000000 0106D0F4 52800020\n\n",
         "[Unlock Penta Pinguin]": "[Unlock Penta Pinguin]\n04000000 0106C6C8 52800020\n\n",
         "[Beat All Oxide Times - Digital NTropy Skin]": "[Beat All Oxide Times - Digital NTropy Skin]\n04000000 0106D3A0 52800020\n\n",
-        "[Unlock All Skins]": "[Unlock All Skins]\n04000000 0106C9BC 52800020\n\n"
+        "[Unlock All Skins]": "[Unlock All Skins]\n04000000 0106C9BC 52800020\n\n",
+        "[Unl. Boost]": "[Unl. Boost]\n041F0000 0F4DA7BC 00000000\n041F0000 0F4DA7C0 00000000\n\n"
     },
     "47E60871471F1CE9": {
         "[RelicRace Crate add 30sec to freeze timer]": "[RelicRace Crate add 30sec to freeze timer]\n04000000 00FBBB4C 1E27D000\n\n",
@@ -106,5 +108,45 @@
         "Crash Team Racing Nitro Fueled v1.0.10 and v1.10.11by Dablackdeath.txt": "WARNING - Enable these when IN-GAME ONLY or will Crash the Full Game",
         "crash team racing 1v015 by xtatu.txt": "",
         "Crash Team Racing Nitro-Fueled v1.0.7 by DBlackDeath.txt": ""
+    },
+    "6C34F9D999E908E8": {
+        "[Beat All Oxide Times - Digital NTropy Skin]": "[Beat All Oxide Times - Digital NTropy Skin]\n04000000 01062200 52800020\n\n",
+        "[RelicRace Crate add 30sec to freeze timer]": "[RelicRace Crate add 30sec to freeze timer]\n04000000 00FB4958 1E27D000\n\n",
+        "[Unlock All Ordinary Items]": "[Unlock All Ordinary Items]\n04000000 01061188 52800020\n\n",
+        "[Unlock All Pit Stop Items]": "[Unlock All Pit Stop Items]\n04000000 010624AC 52800020\n\n",
+        "[Unlock All Skins]": "[Unlock All Skins]\n04000000 0106181C 52800020\n\n",
+        "[Unlock N.Tropy]": "[Unlock N.Tropy]\n04000000 01061F54 52800020\n\n",
+        "[Unlock Penta Pinguin]": "[Unlock Penta Pinguin]\n04000000 01061528 52800020\n\n"
+    },
+    "BE5EE5A46FCDE180": {
+        "[Unlock All Pit Stop / Grand Prix Items]": "[Unlock All Pit Stop / Grand Prix Items]\n04000000 007F0C0C 52800029\n\n"
+    },
+    "C25BB998C6D3C629": {
+        "[Beat All Oxide Times - Digital NTropy Skin]": "[Beat All Oxide Times - Digital NTropy Skin]\n04000000 007BDCB8 52800020\n\n",
+        "[RelicRace Crate add 30sec to freeze timer]": "[RelicRace Crate add 30sec to freeze timer]\n04000000 00712520 1E27D000\n\n",
+        "[RelicRace Crate add 900sec to freeze timer]": "[RelicRace Crate add 900sec to freeze timer]\n04000000 0071251C 1E27D000\n04000000 00712520 1E200800\n\n",
+        "[Unlock All Ordinary Items]": "[Unlock All Ordinary Items]\n04000000 007BD2C0 52800020\n\n",
+        "[Unlock All Pit Stop Items]": "[Unlock All Pit Stop Items]\n04000000 007BDE4C 52800020\n\n",
+        "[Unlock All Skins]": "[Unlock All Skins]\n04000000 007BD5F8 52800020\n\n",
+        "[Unlock N.Tropy]": "[Unlock N.Tropy]\n04000000 007BDB28 52800020\n\n",
+        "[Unlock Penta Pinguin]": "[Unlock Penta Pinguin]\n04000000 007BD45C 52800020\n\n"
+    },
+    "EC79BF385ED287E8": {
+        "[Beat All Oxide Times - Digital NTropy Skin]": "[Beat All Oxide Times - Digital NTropy Skin]\n04000000 007BE528 52800020\n\n",
+        "[RelicRace Crate add 30sec to freeze timer]": "[RelicRace Crate add 30sec to freeze timer]\n04000000 007126A0 1E27D000\n\n",
+        "[Unlock All Ordinary Items]": "[Unlock All Ordinary Items]\n04000000 007BDB30 52800020\n\n",
+        "[Unlock All Pit Stop Items]": "[Unlock All Pit Stop Items]\n04000000 007BE720 52800020\n\n",
+        "[Unlock All Skins]": "[Unlock All Skins]\n04000000 007BDE68 52800020\n\n",
+        "[Unlock N.Tropy]": "[Unlock N.Tropy]\n04000000 007BE398 52800020\n\n",
+        "[Unlock Penta Pinguin]": "[Unlock Penta Pinguin]\n04000000 007BDCCC 52800020\n\n"
+    },
+    "ED5D2D9DF7A61C7D": {
+        "[Beat All Oxide Times - Digital NTropy Skin]": "[Beat All Oxide Times - Digital NTropy Skin]\n04000000 01052D78 52800020\n\n",
+        "[RelicRace Crate add 30sec to freeze timer]": "[RelicRace Crate add 30sec to freeze timer]\n04000000 00FA7A0C 1E27D000\n\n",
+        "[Unlock All Ordinary Items]": "[Unlock All Ordinary Items]\n04000000 01051DF0 52800020\n\n",
+        "[Unlock All Pit Stop / Grand Prix Items]": "[Unlock All Pit Stop / Grand Prix Items]\n04000000 01053018 52800020\n\n",
+        "[Unlock All Skins]": "[Unlock All Skins]\n04000000 01052414 52800020\n\n",
+        "[Unlock N.Tropy]": "[Unlock N.Tropy]\n04000000 01052B0C 52800020\n\n",
+        "[Unlock Penta Pinguin]": "[Unlock Penta Pinguin]\n04000000 01052140 52800020\n\n"
     }
 }

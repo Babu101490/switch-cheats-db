@@ -22,5 +22,15 @@
     },
     "attribution": {
         "Deadly Premonition 2 A Blessing In Disguise.txt": "By Hazerou"
+    },
+    "2481DAFB3EDC6B4E": {
+        "[01# Inf Stamina]": "[01# Inf Stamina]\n04000000 00501270 D65F03C0\n\n",
+        "[02# Max Money]": "[02# Max Money]\n04000000 00502A68 18000080\n04000000 00502A78 05F5E0FF\n\n",
+        "[03# inf ammo]": "[03# inf ammo]\n04000000 00178F98 D503201F\n\n",
+        "[04# Inf Max Bullets]": "[04# Inf Max Bullets]\n580F0000 03D3CE28\n580F1000 000000B8\n580F1000 00000090\n580F1000 00000010\n580F1000 00000010\n580F1000 00000038\n780F0000 00000014\n640F0000 00000000 000003E7\n\n",
+        "[05# No Damage]": "[05# No Damage]\n04000000 0017E540 D65F03C0\n\n",
+        "[inf ammo (off)]": "[inf ammo (off)]\n04000000 00178F98 51000529\n\n",
+        "[Inf Stamina (off)]": "[Inf Stamina (off)]\n04000000 00501270 A9BE4FF4\n\n",
+        "[No Damage (off)]": "[No Damage (off)]\n04000000 0017E540 D10383FF\n\n"
     }
 }

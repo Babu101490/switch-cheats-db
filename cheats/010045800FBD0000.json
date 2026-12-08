@@ -12,5 +12,16 @@
     "attribution": {
         "MushihimeSama 1.0.0 and 1.0.1 by TomSwitch.txt": "note: Infinite Jump can be used after learning double jump\n",
         "MushihimeSama 1.0.0 by TomSwitch.txt": "note: Infinite Jump can be used after learning double jump\n"
+    },
+    "50771111093285F8": {
+        "{master}": "{master}\n54010000 0034E410\n54011000 00000010\n54020000 0029F010\n74021000 000006A4\n94111020\n\n",
+        "[life normal]": "[life normal]\n540F0000 0034E410\n540F1000 00000010\n740F0000 00741B38\n640F0000 00051000 00000003\n\n",
+        "[bomb normal]": "[bomb normal]\n540F0000 0034E410\n540F1000 00000010\n740F0000 00741B3C\n640F0000 00051000 00000003\n\n",
+        "[life ver1.5]": "[life ver1.5]\n04010000 0075DBA8 00000003\n\n",
+        "[bomb ver1.5]": "[bomb ver1.5]\n04010000 0075DBAC 00000003\n\n",
+        "[life novice]": "[life novice]\n04010000 0073BB58 00000003\n\n",
+        "[bomb novice]": "[bomb novice]\n04010000 0073BB5C 00000003\n\n",
+        "[life arrange]": "[life arrange]\n04010000 00744FE8 00000003\n\n",
+        "[bomb arrange]": "[bomb arrange]\n04010000 00744FEC 00000003\n\n"
     }
 }

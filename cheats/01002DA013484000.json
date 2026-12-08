@@ -56,7 +56,26 @@
         "[Docked 720p]": "[Docked 720p]\n08000000 013A916C 000002D0 00000500\n\n",
         "[Docked 810p]": "[Docked 810p]\n08000000 013A916C 0000032A 000005A0\n\n",
         "[Docked 900p]": "[Docked 900p]\n08000000 013A916C 00000384 00000640\n\n",
-        "[Docked 1080p]": "[Docked 1080p]\n08000000 013A916C 00000438 00000780\n\n"
+        "[Docked 1080p]": "[Docked 1080p]\n08000000 013A916C 00000438 00000780\n\n",
+        "[1p hit range off (ibnux)]": "[1p hit range off (ibnux)]\n04000000 00ACE138 1E2E1001\n\n",
+        "[1p hit range on (ibnux)]": "[1p hit range on (ibnux)]\n04000000 00ACE138 1E2E1002\n\n",
+        "[1p inf heath (ibnux)]": "[1p inf heath (ibnux)]\n04000000 00A688A8 D65F03C0\n\n",
+        "[1P INVINCIBLE]": "[1P INVINCIBLE]\n04000000 00AE3E58 D65F03C0\n\n",
+        "[1p speed move 1.25x (ibnux)]": "[1p speed move 1.25x (ibnux)]\n04000000 00A56FE4 1E2E900F\n\n",
+        "[1p speed move 1.5x (ibnux)]": "[1p speed move 1.5x (ibnux)]\n04000000 00A56FE4 1E2F900F\n\n",
+        "[1p speed move 2x (ibnux)]": "[1p speed move 2x (ibnux)]\n04000000 00A56FE4 1E20100F\n\n",
+        "[1p speed move normal (ibnux)]": "[1p speed move normal (ibnux)]\n04000000 00A56FE4 1E2E100F\n\n",
+        "[1p speed run 1.25x (ibnux)]": "[1p speed run 1.25x (ibnux)]\n04000000 00A7346C 1E2E9000\n\n",
+        "[1p speed run 1.5x (ibnux)]": "[1p speed run 1.5x (ibnux)]\n04000000 00A7346C 1E2F9000\n\n",
+        "[1p speed run 2x (ibnux)]": "[1p speed run 2x (ibnux)]\n04000000 00A7346C 1E201000\n\n",
+        "[1p speed run normal (ibnux)]": "[1p speed run normal (ibnux)]\n04000000 00A7346C 1E2E1000\n\n",
+        "[enemy auto Suicide off]": "[enemy auto Suicide off]\n04000000 00FD4530 A9BD57F6\n\n",
+        "[enemy auto Suicide on]": "[enemy auto Suicide on]\n04000000 00FD4530 D65F03C0\n\n",
+        "[speed game 1.25x (ibnux)]": "[speed game 1.25x (ibnux)]\n04000000 0104A4E8 1E2D1000\n\n",
+        "[speed game 1.5x (ibnux)]": "[speed game 1.5x (ibnux)]\n04000000 0104A4E8 1E2E1000\n\n",
+        "[speed game 1.75x (ibnux)]": "[speed game 1.75x (ibnux)]\n04000000 0104A4E8 1E2E9000\n\n",
+        "[speed game 2x (ibnux)]": "[speed game 2x (ibnux)]\n04000000 0104A4E8 1E2F9000\n\n",
+        "[speed game normal (ibnux)]": "[speed game normal (ibnux)]\n04000000 0104A4E8 1E2C1000\n\n"
     },
     "D824D4B1BBD45D03": {
         "[Infinite Stamina]": "[Infinite Stamina]\n04000000 06244B58 000F4240\n\n",
@@ -105,7 +124,13 @@
         "[*Speed R ]": "[*Speed R ]\n80000080\n04000000 06244B68 42880000\n20000000\n\n",
         "[get 9999 ruby+ get itens max on]": "[get 9999 ruby+ get itens max on]\n04000000 00B808A8 D65F03C0\n\n",
         "[get 9999 ruby+ get itens max off]": "[get 9999 ruby+ get itens max off]\n04000000 00B808A8 A9BE4FF4\n\n",
-        "[Moonjump L+A]": "[Moonjump L+A]\n80000041\n04000000 0623E86C 42E00000\n20000000\n\n"
+        "[Moonjump L+A]": "[Moonjump L+A]\n80000041\n04000000 0623E86C 42E00000\n20000000\n\n",
+        "[Infinite Rupees (2500) (Must have first upgrade, maybe more?)]": "[Infinite Rupees (2500) (Must have first upgrade, maybe more?)]\n02000000 05AEB7B2 000009C4\n\n",
+        "[Max Hearts + All Hearts Collected]": "[Max Hearts + All Hearts Collected]\n04000000 05AF0054 00500000\n04000000 05AF0058 00500050\n010E0000 06186B32 00000003\n\n",
+        "[Max Hearts + All Hearts collected]": "[Max Hearts + All Hearts collected]\n04000000 05AF0054\n00500000 04000000\n05AF0058 00500050\n\n",
+        "[Rubis Infinie (1200) (Must have first upgrade)]": "[Rubis Infinie (1200) (Must have first upgrade)]\n02000000 05AEB7B2 000004B0\n\n",
+        "[South Slot with Shield]": "[South Slot with Shield]\n04000000 05AEB520 0064007D\n\n",
+        "[Unlock Tycoon Wallet]": "[Unlock Tycoon Wallet]\n02000000 05AEB742 000000FF\n\n"
     },
     "attribution": {
         "Legend Of Zelda Skyward Sword HD ver 1.0.0 by Asia81.txt": "",

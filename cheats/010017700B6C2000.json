@@ -18,7 +18,11 @@
         "[720p Overall Resolution (Handheld's Default)]": "[720p Overall Resolution (Handheld's Default)]\n580F0000 03ABD4E8 \n780F0000 00000060 \n680F0000 000002D0 00000500 \n780F0000 00000008 \n610F0000 00000000 00000001\n\n",
         "[810p Overall Resolution]": "[810p Overall Resolution]\n580F0000 03ABD4E8 \n780F0000 00000060 \n680F0000 0000032A 000005A0 \n780F0000 00000008 \n610F0000 00000000 00000001\n\n",
         "[900p Overall Resolution]": "[900p Overall Resolution]\n580F0000 03ABD4E8 \n780F0000 00000060 \n680F0000 00000384 00000640 \n780F0000 00000008 \n610F0000 00000000 00000001\n\n",
-        "[1080p Overall Resolution (Docked's Default)]": "[1080p Overall Resolution (Docked's Default)]\n580F0000 03ABD4E8 \n780F0000 00000060 \n680F0000 00000438 00000780 \n780F0000 00000008 \n610F0000 00000000 00000001\n\n"
+        "[1080p Overall Resolution (Docked's Default)]": "[1080p Overall Resolution (Docked's Default)]\n580F0000 03ABD4E8 \n780F0000 00000060 \n680F0000 00000438 00000780 \n780F0000 00000008 \n610F0000 00000000 00000001\n\n",
+        "[05# No damage also for enemy (Off)]": "[05# No damage also for enemy (Off)]\n04000000 002ECA00 F81D0FF5\n\n",
+        "[05# No damage also for enemy (On)]": "[05# No damage also for enemy (On)]\n04000000 002ECA00 D65F03C0\n\n",
+        "[06# Invulnerable *partially*]": "[06# Invulnerable *partially*]\n04000000 002EC734 D503201F\n\n",
+        "[07# Infinite Hearts]": "[07# Infinite Hearts]\n04000000 002EC874 1A95B15A\n\n"
     },
     "9ACB46936749F543": {
         "[Invulnerable]": "[Invulnerable]\n04000000 002C0754 D503201F\n\n",
@@ -28,7 +32,8 @@
         "[02# Infinite jump(on)]": "[02# Infinite jump(on)]\n04000000 0021C698 D503201F\n\n",
         "[02# Infinite Jump(off)]": "[02# Infinite Jump(off)]\n04000000 0021C698 F4031F32\n\n",
         "[nfinte Lives]": "[nfinte Lives]\n04000000 002ED6F0 52800000\n\n",
-        "[Infinite Hearts]": "[Infinite Hearts]\n04000000 002C0894 1A95B15A\n\n"
+        "[Infinite Hearts]": "[Infinite Hearts]\n04000000 002C0894 1A95B15A\n\n",
+        "[Invincible]": "[Invincible]\n04000000 005B2060 52800000\n\n"
     },
     "9BA7F3602D21694F": {
         "[60FPS]": "[60FPS]\n580F0000 03A73870 \n780F0000 00005F14 \n640F0000 00000000 00000001\n\n",

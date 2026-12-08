@@ -9,9 +9,22 @@
         "[No need to load / / No Reload]": "[No need to load / / No Reload]\n04000000 0107B638 D503201F\n\n",
         "[Little game life is not reduced / / Inf Lives in Minigame]": "[Little game life is not reduced / / Inf Lives in Minigame]\n04000000 010B7308 D503201F\n\n",
         "[Small game ammunition is not reduced / / Inf Ammo in Minigame]": "[Small game ammunition is not reduced / / Inf Ammo in Minigame]\n04000000 0108FB98 D503201F\n\n",
-        "[Small game score after 999999 / / Get Score 999999 in Minigame]": "[Small game score after 999999 / / Get Score 999999 in Minigame]\n04000000 0202EF10 52A001E0\n04000000 0202EF14 728847E0\n04000000 0202EF18 B8286A60\n04000000 0202EF1C D65F03C0\n04000000 0202EF20 000120FE\n04000000 010B3B70 943DECE8\n\n"
+        "[Small game score after 999999 / / Get Score 999999 in Minigame]": "[Small game score after 999999 / / Get Score 999999 in Minigame]\n04000000 0202EF10 52A001E0\n04000000 0202EF14 728847E0\n04000000 0202EF18 B8286A60\n04000000 0202EF1C D65F03C0\n04000000 0202EF20 000120FE\n04000000 010B3B70 943DECE8\n\n",
+        "[Enigma Codes x999]": "[Enigma Codes x999]\n041F0000 90FE0C7C 00000999\n\n"
     },
     "attribution": {
         "Wolfenstein 2 the New Colossus.txt": ""
+    },
+    "94C6C3FC4D99C443": {
+        "[Get Score 999999 in Minigame]": "[Get Score 999999 in Minigame]\n04000000 0202DB10\n52A001E0 04000000\n0202DB14 728847E0\n04000000 0202DB18\nB8286A60 04000000\n0202DB1C D65F03C0\n04000000 010B13C0\n943DF1D4\n\n",
+        "[Inf Ammo]": "[Inf Ammo]\n04000000 010615E0 D503201F\n\n",
+        "[Inf Ammo in Minigame]": "[Inf Ammo in Minigame]\n04000000 0108D40C D503201F\n\n",
+        "[Inf Armor]": "[Inf Armor]\n04000000 00D8E8EC 1E2703E0\n04000000 00D8E8F0 1400000B\n\n",
+        "[Inf HP]": "[Inf HP]\n04000000 00D8E968 1E2703E0\n\n",
+        "[Inf HP in Minigame]": "[Inf HP in Minigame]\n04000000 0108B2F0 52800008\n\n",
+        "[Inf Lives in Minigame]": "[Inf Lives in Minigame]\n04000000 010B4B58 D503201F\n\n",
+        "[Inf SubAmmo]": "[Inf SubAmmo]\n04000000 01078E60 2A0003E8\n\n",
+        "[No Instant Die]": "[No Instant Die]\n04000000 00F82638 D503201F\n\n",
+        "[No Reload]": "[No Reload]\n04000000 01078EAC D503201F\n\n"
     }
 }

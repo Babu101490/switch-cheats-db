@@ -8,7 +8,10 @@
         "[100% Accuracy & 0 Retries]": "[100% Accuracy & 0 Retries]\n04000000 006E92D8 5280000A\n\n",
         "[Max BP]": "[Max BP]\n04000000 006F114C 52A001EA\n04000000 006F1150 728847EA\n04000000 006F1154 2A0A03E8\n04000000 006F1158 2A0A03E9\n\n",
         "[1p invicible]": "[1p invicible]\n04000000 002772B8 D65F03C0\n\n",
-        "[knife hit range 5x grafic bag]": "[knife hit range 5x grafic bag]\n04000000 00B0E190 1E229002\n\n"
+        "[knife hit range 5x grafic bag]": "[knife hit range 5x grafic bag]\n04000000 00B0E190 1E229002\n\n",
+        "[Low Mission Time]": "[Low Mission Time]\n04000000 006E926C 1E2703E0\n\n",
+        "[Skill Point Max]": "[Skill Point Max]\n04000000 0078C908 2A0803F4\n\n",
+        "[Strike Mode Coin Max after Sell]": "[Strike Mode Coin Max after Sell]\n04000000 0078F45C AA0803F5\n\n"
     },
     "E816F895B35900A0": {
         "[60 FPS]": "[60 FPS]\n580F0000 01FE0620\n780F0000 0000004C\n640F0000 00000000 42700000\n\n",

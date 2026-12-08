@@ -1,0 +1,17 @@
+{
+    "6F49452BD0B343B1": {
+        "[gold 999999]": "[gold 999999]\n580F0000 0560B2F8\n580F1000 00000528\n580F1000 00000018\n780F0000 00000028\n640F0000 0000169F 000F423F\n\n",
+        "[medals 1000]": "[medals 1000]\n580F0000 0560B2F8\n580F1000 00000528\n580F1000 00000018\n780F0000 00000034\n640F0000 00000001 000003E8\n\n",
+        "[hp mp full on view in menu]": "[hp mp full on view in menu]\n04000000 00CC6ED0 14E08574\n04000000 044E84A0 BD403280\n04000000 044E84A4 BD003680\n04000000 044E84A8 BD402A80\n04000000 044E84AC BD002E80\n04000000 044E84B0 171F7A89\n\n",
+        "[hp mp full on view in menu off]": "[hp mp full on view in menu off]\n04000000 00CC6ED0 BD402E80\n\n",
+        "[ohk]": "[ohk]\n04000000 006FD29C B901941F\n04000000 006FD2A0 2A1F03FA\n\n",
+        "[ohk off]": "[ohk off]\n04000000 006FD29C D63F0100\n04000000 006FD2A0 2A0003FA\n\n",
+        "[hero hp mp fill in battle]": "[hero hp mp fill in battle]\n04000000 00ADAFBC 14E8353F\n04000000 044E84B8 B9419008\n04000000 044E84BC B9019408\n04000000 044E84C0 B9419808\n04000000 044E84C4 B9019C08\n04000000 044E84C8 B9419400\n04000000 044E84CC 1717CABD\n\n",
+        "[hero hp mp fill in battle off]": "[hero hp mp fill in battle off]\n04000000 00ADAFBC B9419400\n\n",
+        "[watch ASM with Breeze]": "[watch ASM with Breeze]\n20000000\n\n",
+        "[strength attribute for heros]": "[strength attribute for heros]\n04000000 0089BB98 FD401EC8\n\n",
+        "[boss hp]": "[boss hp]\n04000000 00AB2670 B9419400\n\n",
+        "[hp all]": "[hp all]\n04000000 00723B78 B9419400\n\n",
+        "[watch ASM with Breeze end]": "[watch ASM with Breeze end]\n20000001\n\n"
+    }
+}

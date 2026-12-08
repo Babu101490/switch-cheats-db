@@ -28,11 +28,22 @@
         "[Inf Health OFF]": "[Inf Health OFF]\n04000000 01521024 17B834EB\n\n",
         "[Instant Item CoolDown]": "[Instant Item CoolDown]\n04000000 015211D8 461C3C00\n04000000 015211D0 1C000040\n\n",
         "[Money x55555 on update]": "[Money x55555 on update]\n04000000 015211F0 529B2060\n\n",
-        "[No Reload *wip*]": "[No Reload *wip*]\n04000000 0152E30C 1E2703E1\n04000000 0019A384 1E2703E1\n04000000 001FE05C 1E2703E1\n\n"
+        "[No Reload *wip*]": "[No Reload *wip*]\n04000000 0152E30C 1E2703E1\n04000000 0019A384 1E2703E1\n04000000 001FE05C 1E2703E1\n\n",
+        "[Money x55555 on update (ibnux)]": "[Money x55555 on update (ibnux)]\n04000000 001FA080 529B2060\n\n"
     },
     "attribution": {
         "Juicy Realm by jericoss ver 2.4.0 transalted by felonious.txt": "",
         "Juicy Realm ver 2.3.3 by DaBlackDeath.txt": "CC buttle and AP buttle codes will only apply during battle\nthese code are only work with atmosphere,because code include address and value check to avoid crash\nI'm not sure that the check is enough to avoid crash,so it's better to use only field cheat code.",
         "Juicy Realm v2.3.0 and v12.31 by DaBlackDeath.txt": "Turn on the cheat code after the stage starts."
+    },
+    "9040949BEE1A224B": {
+        "[Inf Dash]": "[Inf Dash]\n04070000 02C53FB4 BD42BA68\n04070000 02C53FB8 BD02B668\n04070000 02C53FBC D65F03C0\n04070000 0168D048 94571BDB\n\n",
+        "[Inf HP]": "[Inf HP]\n04070000 02C53FC0 B900083F\n04070000 02C53FC4 AA0103F4\n04070000 02C53FC8 D65F03C0\n04070000 02C53FCC 1E007F18\n04070000 0168FAA4 94571147\n04070000 0131F734 1E2703E0\n\n",
+        "[Inf Money]": "[Inf Money]\n04070000 01690A90 4B1F0114\n04070000 01690B34 4B1F0114\n\n",
+        "[Instant Kill]": "[Instant Kill]\n04070000 02C53FE0 54000060\n04070000 02C53FE4 BD40630F\n04070000 02C53FE8 179B2DD5\n04070000 02C53FEC 179B2DC7\n04070000 0131F704 1464D237\n\n",
+        "[Money 7777 by Get]": "[Money 7777 by Get]\n04070000 016906E4 5283CC36\n04070000 01690708 5283CC36\n\n",
+        "[No Reload]": "[No Reload]\n04070000 02C53FD0 1E204008\n04070000 02C53FD4 BD014E80\n04070000 02C53FD8 4EA01C01\n04070000 02C53FDC D65F03C0\n04070000 0168D324 94571B2B\n04070000 01402560 D503201F\n\n",
+        "[Rapid Shot]": "[Rapid Shot]\n04070000 02C36304 1E273000\n04070000 02C36308 BD00CD00\n04070000 02C3630C D65F03C0\n04070000 01439C94 945FF19C\n\n",
+        "[Skill no CD]": "[Skill no CD]\n04070000 02C53FF0 1E200820\n04070000 02C53FF4 1E204002\n04070000 02C53FF8 BD008900\n04070000 02C53FFC D65F03C0\n04070000 0168D204 94571B7B\n\n"
     }
 }

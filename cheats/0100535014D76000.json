@@ -16,7 +16,15 @@
         "[Inf. Mana]": "[Inf. Mana]\n580C0000 038C78B0\n580C1000 000006E0\n580C1000 00000A48\n580C1000 00000040\n780C0000 0000060C\n640C0000 00000000 000F423F\n\n",
         "[Credits: crazy_p]": "[Credits: crazy_p]\n00000000 00000000 00000000\n\n",
         "[60 FPS]": "[60 FPS]\n580F0000 03C6A0B0 \n780F0000 00000F14 \n640F0000 00000000 00000001\n\n",
-        "[30 FPS (Default)]": "[30 FPS (Default)]\n580F0000 03C6A0B0 \n780F0000 00000F14 \n640F0000 00000000 00000002\n\n"
+        "[30 FPS (Default)]": "[30 FPS (Default)]\n580F0000 03C6A0B0 \n780F0000 00000F14 \n640F0000 00000000 00000002\n\n",
+        "[normal]": "[normal]\n04000000 01708564 4B010108\n04000000 0170B014 0B140114\n04000000 016150D4 4B010108\n04000000 0170B7A4 5400004D\n\n",
+        "[demage x 8]": "[demage x 8]\n04000000 01708564 4B010D08\n\n",
+        "[get Coin x16]": "[get Coin x16]\n04000000 0170B014 0B142114\n\n",
+        "[mana don't dec when used]": "[mana don't dec when used]\n04000000 016150D4 D503201F\n\n",
+        "[use mana to have 10000]": "[use mana to have 10000]\n04000000 016150D4 5284E208\n\n",
+        "[refill flask with status screen]": "[refill flask with status screen]\n04000000 0170B7A4 D503201F\n\n",
+        "[key]": "[key]\n580F0000 0378B8E0\n580F1000 000000B8\n580F1000 00000000\n580F1000 00000038\n780F0000 000001EC\n640F0000 00000001 00000031\n\n",
+        "[easy fever]": "[easy fever]\n580F0000 037CDF68\n580F1000 000000B8\n680F0000 00000010 00000005\n\n"
     },
     "31C1F0F685DFD5A2": {
         "[60 FPS]": "[60 FPS]\n580F0000 03D6C630 \n780F0000 00000F14 \n640F0000 00000000 00000001\n\n",

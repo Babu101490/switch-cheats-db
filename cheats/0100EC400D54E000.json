@@ -7,7 +7,9 @@
         "[Money]": "[Money]\n04000000 00FEEEF0 0098967F\n\n",
         "[HP]": "[HP]\n08100000 c189beb0 0001869F 0001869F\n\n",
         "[SP]": "[SP]\n04100000 c189bec0 270F270F\n\n",
-        "[exp]": "[exp]\n04100000 c189beb8 3B9AC9FF\n\n"
+        "[exp]": "[exp]\n04100000 c189beb8 3B9AC9FF\n\n",
+        "[2,000,000,000 Col]": "[2,000,000,000 Col]\n580F0000 00F4AE68\n780F0000 0000BDBC\n640F0000 00000000 0BEBC200\n\n",
+        "[999 Skill Points]": "[999 Skill Points]\n580F0000 00F3C768\n780F1000 00000088\n640F0000 00000000 000003E7\n\n"
     },
     "attribution": {
         "ArtWorldOnline.txt": "[Money]\n04000000 00FEEEF0 0098967F\n\n[HP]\n08100000 c189beb0 0001869F 0001869F\n\n[SP]\n04100000 c189bec0 270F270F\n\n[exp]\n04100000 c189beb8 3B9AC9FF",

@@ -4,5 +4,8 @@
     },
     "attribution": {
         "Sonic Racing Crossworlds.txt": "By Onion Knight\n"
+    },
+    "CF82524FEAE270B6": {
+        "[ instant drift charge]": "[ instant drift charge]\n04000000 0023F94C B9408A75\n80000080\n04000000 0023F94C B9408A75\n04000000 0023F94C 154579E5\n04000000 0539E0E0 18000075\n04000000 0539E0E4 B9008A75\n04000000 0539E0E8 16BA861A\n04000000 0539E0EC 00000003\n20000000\n\n"
     }
 }

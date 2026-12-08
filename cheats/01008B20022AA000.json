@@ -13,7 +13,8 @@
         "[B Moonjump]": "[B Moonjump]\n80000002\n580f0000 00c26c08\n580f1000 000000a0\n780f0000 00000130\n640f0000 00000000 41800000\n20000000\n\n",
         "[Max HP Upgrades]": "[Max HP Upgrades]\n01000000 00e8eac4 00000006\n\n",
         "[Max Vigor Upgrades]": "[Max Vigor Upgrades]\n01000000 00e8ead8 00000011\n\n",
-        "[Have All Cards x9]": "[Have All Cards x9]\n54000000 00000000\n300e0000 00000094\n04000000 00e8f198 00000009\n78000000 00000004\n310e0000\n20000000\n\n"
+        "[Have All Cards x9]": "[Have All Cards x9]\n54000000 00000000\n300e0000 00000094\n04000000 00e8f198 00000009\n78000000 00000004\n310e0000\n20000000\n\n",
+        "[Invincible (NXCheatCode)]": "[Invincible (NXCheatCode)]\n581F0000 4CD072D8\n780F0000 000004C8\n640F0000 00000000 3F800000\n\n"
     },
     "attribution": {
         "Shovel Knight King of Cards by ZiT866.txt": "This Code Becomes Effective While The Motorcycle is Jumping.",

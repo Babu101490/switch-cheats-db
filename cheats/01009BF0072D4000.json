@@ -12,11 +12,32 @@
         "[toad can survive a hit]": "[toad can survive a hit]\n580F0000 011A9958\n580F1000 00000464\n580F1000 000001B0\n780F0000 00000348\n640F0000 00000000 00000000\n\n",
         "[toad invincible]": "[toad invincible]\n580F0000 011A9958\n580F1000 00000464\n580F1000 000001B0\n780F0000 00000344\n640F0000 00000000 000000B3\n\n",
         "[toadette can survive hits]": "[toadette can survive hits]\n580F0000 010739D0\n580F1000 000000B0\n580F1000 000002A8\n580F1000 00000178\n780F0000 00000348\n640F0000 00000000 00000000\n\n",
-        "[toadette invincible]": "[toadette invincible]\n580F0000 010739D0\n580F1000 000000B0\n580F1000 000002A8\n580F1000 00000178\n780F0000 00000344\n640F0000 00000000 000000B3\n\n"
+        "[toadette invincible]": "[toadette invincible]\n580F0000 010739D0\n580F1000 000000B0\n580F1000 000002A8\n580F1000 00000178\n780F0000 00000344\n640F0000 00000000 000000B3\n\n",
+        "[inv]": "[inv]\n04000000 0021E9D0 3940E800\n04000000 0021E9D0 52800020\n\n",
+        "[ Pickaxe]": "[ Pickaxe]\n04000000 0021E9B0 3940E000\n80000200\n04000000 0021E9B0 3940E000\n04000000 0021E9B0 52800020\n20000000\n\n",
+        "[no hit to Brigade and can't pick mushroom off]": "[no hit to Brigade and can't pick mushroom off]\n80000040\n04000000 00322910 F9404800\n04000000 00322914 B4000040\n20000000\n\n",
+        "[no hit to Brigade and can't pick mushroom]": "[no hit to Brigade and can't pick mushroom]\n80000080\n04000000 00322910 D2800000\n04000000 00322914 D65F03C0\n20000000\n\n",
+        "[Off enable]": "[Off enable]\n04000000 0021E9D0 3940E800\n\n",
+        "[99 Lives]": "[99 Lives]\n01100000 46287A58 00000063\n\n",
+        "[9999 Coins]": "[9999 Coins]\n02100000 46287B30 0000270F\n\n"
     },
     "attribution": {
         "Captain Toad by ZiT866 and arismendy64.txt": "",
         "hack.txt": "Keypatch: successfully patched 4 byte(s) at 0x6DA7526910 from [00 48 40 F9] to [00 00 80 D2]\nKeypatch: attempting to modify \"CBZ X0, locret_6DA752691C\" at 0x6DA7526914 to \"ret\"\nKeypatch: successfully patched 4 byte(s) at 0x6DA7526914 from [40 00 00 B4] to [C0 03 5F D6]",
-        "8F75C9B8B7FF69D9.txt": "[Breeze beta79a Captain Toad: Treasure Tracker 1.3.0 TID: 01009BF0072D4000 BID: 8F75C9B8B7FF69D9]\n\n[inv]\n04000000 0021E9D0 3940E800 \n04000000 0021E9D0 52800020 \n\n[\ue0a7 Pickaxe]\n04000000 0021E9B0 3940E000 \n80000200 \n04000000 0021E9B0 3940E000 \n04000000 0021E9B0 52800020 \n20000000 \n\n[no hit to Brigade and can't pick mushroom off]\n80000040 \n04000000 00322910 F9404800 \n04000000 00322914 B4000040 \n20000000 \n\n[no hit to Brigade and can't pick mushroom]\n80000080 \n04000000 00322910 D2800000 \n04000000 00322914 D65F03C0 \n20000000 \n\n[Off enable]\n04000000 0021E9D0 3940E800 \n\n"
+        "8F75C9B8B7FF69D9.txt": "[Breeze beta79a Captain Toad: Treasure Tracker 1.3.0 TID: 01009BF0072D4000 BID: 8F75C9B8B7FF69D9]\n\n[inv]\n04000000 0021E9D0 3940E800 \n04000000 0021E9D0 52800020 \n\n[ Pickaxe]\n04000000 0021E9B0 3940E000 \n80000200 \n04000000 0021E9B0 3940E000 \n04000000 0021E9B0 52800020 \n20000000 \n\n[no hit to Brigade and can't pick mushroom off]\n80000040 \n04000000 00322910 F9404800 \n04000000 00322914 B4000040 \n20000000 \n\n[no hit to Brigade and can't pick mushroom]\n80000080 \n04000000 00322910 D2800000 \n04000000 00322914 D65F03C0 \n20000000 \n\n[Off enable]\n04000000 0021E9D0 3940E800 \n\n"
+    },
+    "464A579132BB5A4C": {
+        "[99 Vidas]": "[99 Vidas]\n01100000 45BC5948 00000063\n\n",
+        "[9999 Monedas]": "[9999 Monedas]\n02100000 45BC5A20 0000270F\n\n",
+        "[Invencibilidad]": "[Invencibilidad]\n01100000 45BC5935 00000001\n\n"
+    },
+    "72710A5310A06266": {
+        "[Get Coin Max in Stage]": "[Get Coin Max in Stage]\n04000000 00253FA8\n52807CF4\n\n",
+        "[Inf Item Time]": "[Inf Item Time]\n04000000 00209BE4\n2A0003E0 80002400\n04000000 00209BE4\n52800008 20000000\n\n",
+        "[New code]": "[New code]\n04000000 00248770\n528009A9 04000000\n00691F00 5200C14B\n\n"
+    },
+    "F87603933ACAA161": {
+        "[99 and Infinity Lives]": "[99 and Infinity Lives]\n01100000 3A64AF5C 00000009\n\n",
+        "[9999 and Infinity Money]": "[9999 and Infinity Money]\n02100000 3A64AFD0 0000270F\n\n"
     }
 }

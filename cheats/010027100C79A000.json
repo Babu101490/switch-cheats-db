@@ -20,7 +20,10 @@
         "[Max ATK]": "[Max ATK]\n041F0000 30E4D1A8 0000270F\n\n",
         "[Max Magic ATK]": "[Max Magic ATK]\n041F0000 30E4D1AC 0000270F\n\n",
         "[Max DEF]": "[Max DEF]\n041F0000 30E4D1B0 0000270F\n\n",
-        "[Rapid Fire (Hold A)]": "[Rapid Fire (Hold A)]\n80000001\n041F0000 30E4D238 00000800\n20000000\n\n"
+        "[Rapid Fire (Hold A)]": "[Rapid Fire (Hold A)]\n80000001\n041F0000 30E4D238 00000800\n20000000\n\n",
+        "[Hit Range UP]": "[Hit Range UP]\n041F0000 30E4D080 FFFFFFFF\n\n",
+        "[Inf HP]": "[Inf HP]\n041F0000 30E4D030 0000270F\n\n",
+        "[Inf RP]": "[Inf RP]\n041F0000 30E4D034 0270F000\n\n"
     },
     "attribution": {
         "Rune Factory 4 Special ver 1.0.1 by silien3.txt": "Before going to a Mach disable codes. And you must be first at the beginning. ",

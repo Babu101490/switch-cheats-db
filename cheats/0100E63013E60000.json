@@ -1,0 +1,10 @@
+{
+    "E6F4C70E2960B195": {
+        "[Off enable]": "[Off enable]\n040E0000 00A036F8 1A9F17E0\n040E0000 00A037C4 1A9F17E0\n040E0000 00A0373C 1A9F17E0\n04000000 00D25E84 B9403509\n040E0000 00A0365C 1A9F17E0\n\n",
+        "[Infinite Oxygen]": "[Infinite Oxygen]\n04000000 00A036F8 52800020\n\n",
+        "[Infinite Backpack Power]": "[Infinite Backpack Power]\n040E0000 00A037C4 52800020\n\n",
+        "[Invincible]": "[Invincible]\n040E0000 00A0373C 52800020\n\n",
+        "[Research Points Never Decrease]": "[Research Points Never Decrease]\n04000000 00D25E84 2A1F03E9\n\n",
+        "[Infinite Fuel]": "[Infinite Fuel]\n040E0000 00A0365C 52800020\n\n"
+    }
+}

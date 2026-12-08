@@ -11,9 +11,11 @@
         "[Docked RRS 810p]": "[Docked RRS 810p]\n580F0000 00BEC058\n580F1000 00000940\n580F1000 00009718\n580F1000 00000008\n580F1000 00000020\n780F0000 0000001C\n680F0000 0000032A 000005A0\n\n",
         "[Docked RRS 900p]": "[Docked RRS 900p]\n580F0000 00BEC058\n580F1000 00000940\n580F1000 00009718\n580F1000 00000008\n580F1000 00000020\n780F0000 0000001C\n680F0000 00000384 00000640\n\n",
         "[Docked RRS 1080p]": "[Docked RRS 1080p]\n580F0000 00BEC058\n580F1000 00000940\n580F1000 00009718\n580F1000 00000008\n580F1000 00000020\n780F0000 0000001C\n680F0000 00000438 00000780\n\n",
-        "[Disable RRS Lock (Re-Enable D.R.S.)]": "[Disable RRS Lock (Re-Enable D.R.S.)]\n580F0000 00BEC058\n580F1000 00000940\n580F1000 00009718\n580F1000 00000008\n580F1000 00000020\n780F0000 00000008\n680F0000 000002D0 00000500\n780F0000 00000014\n680F0000 00000438 00000780\n780F0000 00000030\n680F0000 0000021C 000003C0\n\n"
+        "[Disable RRS Lock (Re-Enable D.R.S.)]": "[Disable RRS Lock (Re-Enable D.R.S.)]\n580F0000 00BEC058\n580F1000 00000940\n580F1000 00009718\n580F1000 00000008\n580F1000 00000020\n780F0000 00000008\n680F0000 000002D0 00000500\n780F0000 00000014\n680F0000 00000438 00000780\n780F0000 00000030\n680F0000 0000021C 000003C0\n\n",
+        "[score]": "[score]\n04100000 508D30A0 00022701\n\n",
+        "[score (Tom)]": "[score (Tom)]\n580F0000 00BEC058\n580F1000 000000B8\n580F1000 00000050\n580F1000 000000F0\n580F1000 000001A0\n580F1000 00000038\n640F0000 00000000 00022701\n\n"
     },
     "attribution": {
-        "Kirby\u2019s Dream Buffet.txt": "By Hazerou\n\nThis Game is buggy. FPS will drop straight to 30 if Switch can't handle 60 FPS. It will also sometimes locks FPS back to 30 if you press home then go back to the Game or Pause - Unpause the Game. You have to Pause - Unpause it again until it goes back to 60 FPS.\n\nIncluded in the text file;\n\nHandheld RRS Cheats from [360p] up to [720p].\n\nDocked RRS Cheats from [720p] up to [1080p].\n\nhttps://youtube.com/shorts/OqwPavxkCN0"
+        "Kirby’s Dream Buffet.txt": "By Hazerou\n\nThis Game is buggy. FPS will drop straight to 30 if Switch can't handle 60 FPS. It will also sometimes locks FPS back to 30 if you press home then go back to the Game or Pause - Unpause the Game. You have to Pause - Unpause it again until it goes back to 60 FPS.\n\nIncluded in the text file;\n\nHandheld RRS Cheats from [360p] up to [720p].\n\nDocked RRS Cheats from [720p] up to [1080p].\n\nhttps://youtube.com/shorts/OqwPavxkCN0"
     }
 }

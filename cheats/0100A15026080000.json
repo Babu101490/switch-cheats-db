@@ -1,0 +1,11 @@
+{
+    "7E0AFD1097E8DADD": {
+        "[add exp x9]": "[add exp x9]\n04000000 00052760 2A1C03E2\n04000000 00052760 0B1C0F82\n\n",
+        "[cp x256]": "[cp x256]\n04000000 00015634 0B01014A\n04000000 00015634 0B01214A\n\n",
+        "[For info]": "[For info]\n20000000\n\n",
+        "[exp read]": "[exp read]\n04000000 0051E2E8 B9406C00\n\n",
+        "[qty read]": "[qty read]\n04000000 0052C698 B9400D6C\n\n",
+        "[hp read all]": "[hp read all]\n04000000 005D76A8 29432809\n\n",
+        "[ end]": "[ end]\n20000001\n\n"
+    }
+}

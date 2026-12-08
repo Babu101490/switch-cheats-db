@@ -33,7 +33,8 @@
         "[Golden Axe 2 Full Potions]": "[Golden Axe 2 Full Potions]\n11050000 030eb152 00000001\n01000000 030eb22b 00000005\n20000000\n11050000 030eb152 00000002\n01000000 030eb22b 00000008\n20000000\n11050000 030eb152 00000003\n01000000 030eb22b 00000004\n20000000\n\n",
         "[Golden Axe 2 Infinite HP]": "[Golden Axe 2 Infinite HP]\n01000000 030eb1e7 00000005\n\n",
         "[Golden Axe 3 Full Potions]": "[Golden Axe 3 Full Potions]\n01000000 030f728d 00000006\n\n",
-        "[Golden Axe 3 Infinite HP]": "[Golden Axe 3 Infinite HP]\n01000000 030f728f 00000033\n\n"
+        "[Golden Axe 3 Infinite HP]": "[Golden Axe 3 Infinite HP]\n01000000 030f728f 00000033\n\n",
+        "[Sonic 2 99 Rings]": "[Sonic 2 99 Rings]\n020F0000 030FA7C8 000003E7\n\n"
     },
     "attribution": {
         "Sega Mega Drive Classics ver 1.0.2 USA by wiitendo.txt": "Before going to a Mach disable codes. And you must be first at the beginning. "

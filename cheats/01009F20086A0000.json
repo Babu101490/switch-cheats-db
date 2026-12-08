@@ -31,5 +31,23 @@
         "[Inf HP]": "[Inf HP]\n040A0000 021DFE80 2A0903E8\n\n",
         "[Invincible]": "[Invincible]\n040A0000 02143F28 52800048\n\n",
         "[--SectionEnd:Battle--]": "[--SectionEnd:Battle--]\n00000000 00000000 00000000\n\n"
+    },
+    "360954416F3AE3BF": {
+        "[Get Power Max]": "[Get Power Max]\n04000000 00020DC8 52807CE9\n04000000 00020DF4 2A0003E0\n04000000 00420A28 0000397B\n\n",
+        "[Inf Boss Battle Time]": "[Inf Boss Battle Time]\n04000000 000641C0 2A0003E0\n\n",
+        "[Inf Retry]": "[Inf Retry]\n04000000 0008BE7C 2A0003E0\n\n",
+        "[Inf Use Power]": "[Inf Use Power]\n04000000 00020E70 52800001\n\n",
+        "[Instant Over Boss Battle]": "[Instant Over Boss Battle]\n04000000 000641B8 52800008\n\n",
+        "[Invicible]": "[Invicible]\n04000000 0008BFEC 1400003C\n\n",
+        "[Must be Chain]": "[Must be Chain]\n04000000 00420A2C 00003953\n04000000 00020C70 2A0103E9\n\n"
+    },
+    "6CB42A082864095C": {
+        "[Get Power Max]": "[Get Power Max]\n04000000 00020DC8 52807CE9\n04000000 00020DF4 2A0003E0\n04000000 00420A28 0000397B\n\n",
+        "[Inf Boss Battle Time]": "[Inf Boss Battle Time]\n04000000 000641A4 2A0003E0\n\n",
+        "[Inf Retry]": "[Inf Retry]\n04000000 0008BE60 2A0003E0\n\n",
+        "[Inf Use Power]": "[Inf Use Power]\n04000000 00020E70 52800001\n\n",
+        "[Instant Over Boss Battle]": "[Instant Over Boss Battle]\n04000000 0006419C 52800008\n\n",
+        "[Invicible]": "[Invicible]\n04000000 0008BFD0 1400003C\n\n",
+        "[Must be Chain]": "[Must be Chain]\n04000000 00420A2C 00003953\n04000000 00020C70 2A0103E9\n\n"
     }
 }

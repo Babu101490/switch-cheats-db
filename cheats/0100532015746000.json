@@ -13,6 +13,9 @@
         "[Points x2]": "[Points x2]\n040C0000 014228E4 0B080528\n\n",
         "[Points x4]": "[Points x4]\n040C0000 014228E4 0B080928\n\n",
         "[Max Score]": "[Max Score]\n040C0000 014228DC 142383F5\n\n",
-        "[Credits: crazy_p]": "[Credits: crazy_p]\n00000000 00000000 00000000\n\n"
+        "[Credits: crazy_p]": "[Credits: crazy_p]\n00000000 00000000 00000000\n\n",
+        "[A Add lots of souls]": "[A Add lots of souls]\n04000000 01398CC4 11404129\n\n",
+        "[ full HP ]": "[ full HP ]\n04000000 01395440 52800C80\n\n",
+        "[ full HP off]": "[ full HP off]\n04000000 01395440 4B150380\n\n"
     }
 }

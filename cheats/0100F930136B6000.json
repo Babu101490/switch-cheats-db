@@ -44,5 +44,35 @@
         "R Type 2 ver 1.0.3 by wiitendo84 and Tomswitch.txt": "{Do not steal and distribute these cheats on another site. Exclusive to GBAtemp}\n\nAdded speed up and moonjump codes <3 couldnt have done it without the speedrunning community for Ty the Tasmanian Tiger. thank you especially to Phoenix on discord for his trainer on pc initially",
         "R-Type Final 2 v1.0.5 (v327680) by Eiffel ver 1.0.4 and 1.0.2 and 1.0.6 by xtatu and Tomswitch and Eiffel.txt": "{Do not steal and distribute these cheats on another site. Exclusive to GBAtemp}\n\nAdded speed up and moonjump codes <3 couldnt have done it without the speedrunning community for Ty the Tasmanian Tiger. thank you especially to Phoenix on discord for his trainer on pc initially",
         "R Type 2 ver 1.0.3 by Patjenova and wiitendo84 and Tomswitch.txt": "{Do not steal and distribute these cheats on another site. Exclusive to GBAtemp}\n\nAdded speed up and moonjump codes <3 couldnt have done it without the speedrunning community for Ty the Tasmanian Tiger. thank you especially to Phoenix on discord for his trainer on pc initially"
+    },
+    "D70DAB7DEAC6EC8A": {
+        "[life]": "[life]\n04000000 014CDE28 51000408\n04000000 014CDE28 11000408\n\n",
+        "[inv]": "[inv]\n04000000 0161B040 D10383FF\n04000000 0161B040 D65F03C0\n\n",
+        "[iv]": "[iv]\n04000000 0161B4C0 D10383FF\n04000000 0161B4C0 D65F03C0\n\n",
+        "[Off enable]": "[Off enable]\n04000000 014CDE28 51000408\n04000000 0161B040 D10383FF\n04000000 010F5E9C 94ED2499\n04000000 010F7FF4 94ED1C43\n\n",
+        "[inf dose]": "[inf dose]\n04000000 010F5E9C D503201F\n04000000 010F7FF4 D503201F\n\n",
+        "[2]": "[2]\n04000000 010F7FF4 94ED1C43\n\n",
+        "[i3]": "[i3]\n04000000 0161B280 D10383FF\n04000000 0161B280 D65F03C0\n\n",
+        "[Off enable (tomvita)]": "[Off enable (tomvita)]\n04000000 014CDE28 51000408\n04000000 0161B040 D10383FF\n04000000 0161B4C0 D10383FF\n04000000 0161B280 D10383FF\n\n",
+        "[b]": "[b]\n04000000 00B1A350 4EA01C08\n04000000 00B1A350 1E273008\n\n",
+        "[Off enable (tomvita 2)]": "[Off enable (tomvita 2)]\n04000000 014CDE28 51000408\n04000000 0161B040 D10383FF\n04000000 0161B4C0 D10383FF\n04000000 0161B280 D10383FF\n04000000 00B1A350 4EA01C08\n\n"
+    },
+    "D964F65FCB9D9982": {
+        "[1) Infinite Lives]": "[1) Infinite Lives]\n040E0000 00E39008 52800128\n\n",
+        "[1p invincible off get items]": "[1p invincible off get items]\n04000000 0308F5A0 F81D0FF5\n\n",
+        "[1p invincible on]": "[1p invincible on]\n04000000 0308F5A0 D65F03C0\n\n",
+        "[2) Instant Beam Charge]": "[2) Instant Beam Charge]\n040E0000 00E403D8 BD044660\n\n",
+        "[3) Infinite DOSE]": "[3) Infinite DOSE]\n040E0000 00BB099C D503201F\n040E0000 00BB20E4 D503201F\n\n",
+        "[4) Max R-coins (set at stage end)]": "[4) Max R-coins (set at stage end)]\n040E0000 00BCDF10 1A88B10A\n040E0000 00BCDF18 1A88B108\n\n",
+        "[5) Max Resources (set at stage end)]": "[5) Max Resources (set at stage end)]\n040E0000 00BD937C 1A89B12B\n040E0000 00BD9398 1A89B129\n\n",
+        "[6) Invincible]": "[6) Invincible]\n040E0000 0308F5F8 D63F0100\n80000200\n040E0000 0308F5F8 D503201F\n20000000\n\n"
+    },
+    "EA26613EA5A1479A": {
+        "[1) Infinite Lives]": "[1) Infinite Lives]\n040E0000 00DD2178 52800128\n\n",
+        "[2) Instant Beam Charge]": "[2) Instant Beam Charge]\n040E0000 00DD9448 BD044660\n\n",
+        "[3) Infinite DOSE]": "[3) Infinite DOSE]\n040E0000 00B733BC D503201F\n040E0000 00B74814 D503201F\n\n",
+        "[4) Max R-coins (set at stage end)]": "[4) Max R-coins (set at stage end)]\n040E0000 00B90BC0 1A88B10A\n040E0000 00B90BC8 1A88B108\n\n",
+        "[5) Max Resources (set at stage end)]": "[5) Max Resources (set at stage end)]\n040E0000 00B9C67C 1A89B12B\n040E0000 00B9C698 1A89B129\n\n",
+        "[6) Invincible (ZR Pressed)]": "[6) Invincible (ZR Pressed)]\n040E0000 03002F38 D63F0100\n80000200\n040E0000 03002F38 D503201F\n20000000\n\n"
     }
 }

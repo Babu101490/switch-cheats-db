@@ -28,7 +28,12 @@
         "[Always Golden Donkey(on:R3&Left off:R3&Right)]": "[Always Golden Donkey(on:R3&Left off:R3&Right)]\n80001020\n04000000 00255808 1E2703E1\n20000000\n80004020\n04000000 00255808 1E2703E2\n20000000\n\n",
         "[Speed Up(on:Left&+key off:Right&+key)]": "[Speed Up(on:Left&+key off:Right&+key)]\n80001400\n04000000 00299E14 1E201003\n20000000\n80004400\n04000000 00299E14 1E2E1003\n20000000\n\n",
         "[Invincible(on:Top&+key off:Bottom&+key)]": "[Invincible(on:Top&+key off:Bottom&+key)]\n80002400\n04000000 002D37F8 D65F03C0\n04000000 0036402C D65F03C0\n20000000\n80008400\n04000000 002D37F8 D10143FF\n04000000 0036402C D10143FF\n20000000\n\n",
-        "[Enemy Freeze(on:Left&-key off:Right&-key)]": "[Enemy Freeze(on:Left&-key off:Right&-key)]\n80001800\n04000000 0051A8D0 D65F03C0\n04000000 00528604 D65F03C0\n04000000 0052BFA0 D65F03C0\n20000000\n80004800\n04000000 0051A8D0 D10143FF\n04000000 00528604 D10143FF\n04000000 0052BFA0 D10143FF\n20000000\n\n"
+        "[Enemy Freeze(on:Left&-key off:Right&-key)]": "[Enemy Freeze(on:Left&-key off:Right&-key)]\n80001800\n04000000 0051A8D0 D65F03C0\n04000000 00528604 D65F03C0\n04000000 0052BFA0 D65F03C0\n20000000\n80004800\n04000000 0051A8D0 D10143FF\n04000000 00528604 D10143FF\n04000000 0052BFA0 D10143FF\n20000000\n\n",
+        "[Infinite time chrono mode]": "[Infinite time chrono mode]\n041F0000 B601E5EC 00000000\n\n",
+        "[Invul. Press R-Stick to Die]": "[Invul. Press R-Stick to Die]\n04000000 001FB5D0 D65F03C0\n80000020\n04000000 001FB5D0 F9412008\n20000000\n\n",
+        "[MoonJump]": "[MoonJump]\n04000000 001FAB48 1E27D001\n\n",
+        "[Moonjump x8]": "[Moonjump x8]\n04000000 001FAB48 1E241001\n\n",
+        "[No Damage by Spikes]": "[No Damage by Spikes]\n04000000 001FBB4C D65F03C0\n\n"
     },
     "attribution": {
         "Donkey Kong Country ver 1.0,2 by patjenova.txt": "This Code Becomes Effective While The Motorcycle is Jumping."

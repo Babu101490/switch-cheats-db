@@ -15,5 +15,10 @@
     },
     "attribution": {
         "Wolfenstein Youngblood v1.1.txt": ""
+    },
+    "C8FDF722E6BACFFA": {
+        "[05# Inf Health Player - not sister]": "[05# Inf Health Player - not sister]\n04000000 014F2778 1E2703E2\n\n",
+        "[Inf Ammo]": "[Inf Ammo]\n04000000 019095D0 D65F03C0\n\n",
+        "[No Damage]": "[No Damage]\n04000000 014F2640 D65F03C0\n\n"
     }
 }

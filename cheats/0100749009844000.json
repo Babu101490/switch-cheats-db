@@ -11,5 +11,10 @@
     },
     "attribution": {
         "20XX by ZiT866.txt": "Before going to a Mach disable codes. And you must be first at the beginning. "
+    },
+    "2E4D252AA9547F98": {
+        "[Bolts 255]": "[Bolts 255]\n04010000 00F983CC 000000FF\n\n",
+        "[Cancel Bolt Subtraction]": "[Cancel Bolt Subtraction]\n04010000 00F983C8 00000000\n\n",
+        "[Soul Chip 255]": "[Soul Chip 255]\n04000000 00F983C0 000000FF\n\n"
     }
 }

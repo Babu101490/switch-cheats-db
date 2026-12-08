@@ -1,0 +1,11 @@
+{
+    "4ABB77890BA0D8F2": {
+        "[ hp fill]": "[ hp fill]\n04000000 036A668C BD416000\n80000100\n04000000 036A668C BD416000\n04010000 036A668C 14CD55C5\n04010000 069FBDA0 BD416C00\n04010000 069FBDA4 BD016000\n04010000 069FBDA8 1732AA3A\n04010000 069FBDAC 00000064\n20000000\n\n",
+        "[hp zero mod to hp fill]": "[hp zero mod to hp fill]\n80000300\n04010000 069FBDA4 B901601F\n20000000\n\n",
+        "[for DIY]": "[for DIY]\n20000000\n\n",
+        "[hp read]": "[hp read]\n04000000 036A668C BD416000\n\n",
+        "[qty read]": "[qty read]\n04000000 033C2E10 B9401800\n\n",
+        "[value read]": "[value read]\n04000000 02681984 BD403100\n\n",
+        "[read end]": "[read end]\n20000001\n\n"
+    }
+}

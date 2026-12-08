@@ -26,5 +26,33 @@
     "attribution": {
         "Dark Souls Remastered 1.0.3.txt": "",
         "DARK SOULS REMASTERED.txt": "By masagrator\nhttps://gbatemp.net/threads/dark-souls-60-fps-mod.557760/\n\nLadder glitch is fixed in fpslocker patch\n\nPotential crashing issues include:\nDuring Ornstein and Smough's mid-fight cutscene (Ornstein defeated first, idk about the other version)\nWhen Super Smough's AOE lightning attack lands\nAfter entering Ceaseless Discharge's fog gate, turning around to look at the gate again\nDuring Centipede Demon's intro cutscene\n"
+    },
+    "9985B82CC518FFAF": {
+        "[Attonement]": "[Attonement]\n041F0000 A2BCF7C8 00000063\n\n",
+        "[Dexterity]": "[Dexterity]\n041F0000 A2BCF7E0 00000063\n\n",
+        "[Endurance]": "[Endurance]\n041F0000 A2BCF7D0 00000063\n\n",
+        "[Faith]": "[Faith]\n041F0000 A2BCF7F8 00000063\n\n",
+        "[HP]": "[HP]\n041F0000 A2BCF79C 0000270F\n\n",
+        "[Humanity]": "[Humanity]\n041F0000 A2BCF808 00000063\n\n",
+        "[Intelligence]": "[Intelligence]\n041F0000 A2BCF7F0 00000063\n\n",
+        "[Resistance]": "[Resistance]\n041F0000 A2BCF7E8 00000063\n\n",
+        "[Soul]": "[Soul]\n041F0000 A2BCF814 0098967F\n\n",
+        "[SP]": "[SP]\n041F0000 A2BCF7B8 0000270F\n\n",
+        "[Strength]": "[Strength]\n041F0000 A2BCF7D8 00000063\n\n",
+        "[Vitality]": "[Vitality]\n041F0000 A2BCF7C0 00000063\n\n"
+    },
+    "F4B72C9EF704CA64": {
+        "[Attonement]": "[Attonement]\n041F0000 A2BCF7C8 00000063\n\n",
+        "[Dexterity]": "[Dexterity]\n041F0000 A2BCF7E0 00000063\n\n",
+        "[Endurance]": "[Endurance]\n041F0000 A2BCF7D0 00000063\n\n",
+        "[Faith]": "[Faith]\n041F0000 A2BCF7F8 00000063\n\n",
+        "[HP]": "[HP]\n041F0000 A2BCF79C 0000270F\n\n",
+        "[Humanity]": "[Humanity]\n041F0000 A2BCF808 00000063\n\n",
+        "[Intelligence]": "[Intelligence]\n041F0000 A2BCF7F0 00000063\n\n",
+        "[Resistance]": "[Resistance]\n041F0000 A2BCF7E8 00000063\n\n",
+        "[Soul]": "[Soul]\n041F0000 A2BCF814 0098967F\n\n",
+        "[SP]": "[SP]\n041F0000 A2BCF7B8 0000270F\n\n",
+        "[Strength]": "[Strength]\n041F0000 A2BCF7D8 00000063\n\n",
+        "[Vitality]": "[Vitality]\n041F0000 A2BCF7C0 00000063\n\n"
     }
 }

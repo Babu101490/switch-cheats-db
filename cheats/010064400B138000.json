@@ -7,5 +7,8 @@
     "attribution": {
         "v-rally 4 by merlin555 uploaded by toro00.txt": "*Activate at the start of each mission\n*Sometimes enemies also have infinite life, disable it and in a few moments they can die.",
         "V-Rally 4.txt": "by hazerou"
+    },
+    "C07B867928055E3D": {
+        "[Money]": "[Money]\n02100000 7D311098\n0000FFFF 02100000\n7D31109A 000078FF\n20000000\n\n"
     }
 }

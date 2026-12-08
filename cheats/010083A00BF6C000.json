@@ -7,7 +7,18 @@
         "[Faith don't decrease]": "[Faith don't decrease]\n04000000 001511D0 4B080128 \n80000004 \n04000000 001511D0 0B080128 \n20000000\n\n",
         "[Purple Ord multiplier x128 (hold ZL when receiving)]": "[Purple Ord multiplier x128 (hold ZL when receiving)]\n04000000 00150EC0 0B080128 \n80000100 \n04000000 00150EC0 0B081D28 \n20000000\n\n",
         "[Get Purple Orb when spend (hold ZL)]": "[Get Purple Orb when spend (hold ZL)]\n04000000 001514A4 4B080128 \n80000100 \n04000000 001514A4 0B080128 \n20000000\n\n",
-        "[Cheats by: Deadqool]": "[Cheats by: Deadqool]\n20000000\n\n"
+        "[Cheats by: Deadqool]": "[Cheats by: Deadqool]\n20000000\n\n",
+        "[qty add when used]": "[qty add when used]\n04000000 001511D0 4B080128\n04000000 001511D0 0B080128\n\n",
+        "[orb add when used]": "[orb add when used]\n04000000 001514A4 4B080128\n04000000 001514A4 0B080128\n\n",
+        "[stm full]": "[stm full]\n04000000 0015030C FD400401\n04000000 0015030C 14056B2D\n04000000 002AAFC0 5C000061\n04000000 002AAFC4 FD000401\n04000000 002AAFC8 17FA94D2\n04000000 002AAFCC 00000000\n04000000 002AAFD0 408F4000\n\n",
+        "[  bless]": "[  bless]\n04000000 00150384 1A9FB7E0\n80000300\n04000000 00150384 1A9FB7E0\n04000000 00150384 1A9FC7E0\n20000000\n\n",
+        "[read stats]": "[read stats]\n04000000 0015036C B9400809\n\n",
+        "[read more stats]": "[read more stats]\n04000000 00139560 B9400809\n\n",
+        "[add time and more]": "[add time and more]\n04000000 0015BE44 4B080148\n04000000 0015BE44 0B080148\n\n",
+        "[Off enable]": "[Off enable]\n04000000 001511D0 4B080128\n04000000 0015BE44 4B080148\n04000000 00150384 1A9FB7E0\n04000000 0015030C FD400401\n\n",
+        "[orb]": "[orb]\n580F0000 1EDD07D8\n580F1000 00000370\n780F0000 00000578\n640F0000 00000000 00000211\n\n",
+        "[stm]": "[stm]\n580F0000 1EDD07D8\n580F1000 00000370\n780F0000 00000028\n680F0000 405E0000 00000000\n\n",
+        "[damage x16]": "[damage x16]\n04000000 0015BE94 4B0A0129\n04000000 0015BE94 4B0A1129\n\n"
     },
     "attribution": {
         "Dark Devotion.txt": ""

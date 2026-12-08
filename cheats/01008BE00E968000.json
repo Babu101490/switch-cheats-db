@@ -28,5 +28,12 @@
     },
     "attribution": {
         "Cat Quest II v1.0.0 by Optanic and ver 1.0.7 by patjenova.txt": ""
+    },
+    "220C1F10A8BB9C40": {
+        "[Augmentation du niveau de l'équipement 2 fois]": "[Augmentation du niveau de l'équipement 2 fois]\n04000000 002FDC20 0B0006C0\n\n",
+        "[Augmentation du niveau de l'équipement 4 fois]": "[Augmentation du niveau de l'équipement 4 fois]\n04000000 002FDC20 0B000AC0\n\n",
+        "[Augmentation du niveau de l'équipement 8 fois]": "[Augmentation du niveau de l'équipement 8 fois]\n04000000 002FDC20 0B000EC0\n\n",
+        "[L'effet Booste de niveau d'équipement est désactivé]": "[L'effet Booste de niveau d'équipement est désactivé]\n04000000 002FDC20 0B160000\n04000000 00EF26C0 6B01001F\n\n",
+        "[Maximum après la mise à niveau du niveau d'équipement]": "[Maximum après la mise à niveau du niveau d'équipement]\n04000000 00EF26C0 D503201F\n\n"
     }
 }
